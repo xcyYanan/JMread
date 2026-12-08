@@ -1,0 +1,1989 @@
+{
+  "format": 1,
+  "base_apk_sha256": "2550557810a7f32761d1536b735d044eff80f78ff0ef43d4e28643fb456ddc39",
+  "files": [
+    {
+      "path": "AndroidManifest.xml",
+      "before": "258c65ea691c3fa086b0b78f99e583fce0ed67d5705a6d6cf523d3abca4f809e",
+      "after": "ef367ecfc326b9ace6a6765b2ffdaba0d47388df365ae2912f09ad481ba2a643",
+      "edits": [
+        [
+          1,
+          1,
+          "<manifest xmlns:android=\"http://schemas.android.com/apk/res/android\" android:compileSdkVersion=\"34\" android:compileSdkVersionCodename=\"14\" package=\"com.local.litereader.testbuild\" platformBuildVersionCode=\"34\" platformBuildVersionName=\"14\">\n"
+        ],
+        [
+          3,
+          0,
+          "    <uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\"/>\n"
+        ],
+        [
+          8,
+          0,
+          "    <uses-permission android:name=\"android.permission.POST_NOTIFICATIONS\"/>\n"
+        ],
+        [
+          11,
+          1,
+          "        <provider android:authorities=\"com.local.litereader.testbuild.downloads\" android:exported=\"true\" android:grantUriPermissions=\"true\" android:name=\"com.local.litereader.android.DownloadDocumentsProvider\" android:permission=\"android.permission.MANAGE_DOCUMENTS\">\n"
+        ],
+        [
+          21,
+          1,
+          "        <activity android:enableOnBackInvokedCallback=\"false\" android:exported=\"true\" android:name=\"com.local.litereader.android.MainActivity\" android:windowSoftInputMode=\"adjustResize\"/>\n"
+        ],
+        [
+          23,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_50\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal50\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          29,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_49\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal49\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          35,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_48\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal48\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          41,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_47\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal47\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          47,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_46\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal46\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          53,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_45\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal45\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          59,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_44\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal44\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          65,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_43\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal43\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          71,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_42\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal42\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          77,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_41\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal41\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          83,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_40\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal40\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          89,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_39\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal39\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          95,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_38\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal38\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          101,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_37\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal37\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          107,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_36\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal36\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          113,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_35\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal35\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          119,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_34\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal34\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          125,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_33\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal33\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          131,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_32\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal32\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          137,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_31\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal31\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          143,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_30\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal30\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          149,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_29\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal29\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          155,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_28\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal28\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          161,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_27\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal27\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          167,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_26\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal26\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          173,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_25\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal25\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          179,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_24\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal24\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          185,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_23\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal23\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          191,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_22\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal22\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          197,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_21\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal21\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          203,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_20\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal20\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          209,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_19\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal19\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          215,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_18\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal18\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          221,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_17\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal17\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          227,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_16\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal16\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          233,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_15\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal15\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          239,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_14\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal14\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          245,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_13\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal13\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          251,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_12\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal12\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          257,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_11\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal11\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          263,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_10\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal10\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          269,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_09\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal09\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          275,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_08\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal08\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          281,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_07\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal07\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          287,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_06\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal06\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          293,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_05\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal05\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          299,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_04\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal04\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          305,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_03\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal03\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          311,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_02\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal02\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          317,
+          1,
+          "        <activity-alias android:enabled=\"false\" android:exported=\"true\" android:icon=\"@drawable/achievement_animal_01\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherAnimal01\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ],
+        [
+          323,
+          1,
+          "        <activity-alias android:enabled=\"true\" android:exported=\"true\" android:icon=\"@drawable/app_icon\" android:label=\"JMread\" android:name=\"com.local.litereader.testbuild.android.LauncherDefault\" android:targetActivity=\"com.local.litereader.android.LauncherActivity\">\n"
+        ]
+      ]
+    },
+    {
+      "path": "apktool.yml",
+      "before": "fe0b3ac13d031e7bcf8e3f79478cd833bfefac98415ddf3d6b5add6abc1d5361",
+      "after": "9ffa9bcb92c5f83fe9025ce91d5cd52705001c8240999e99ead71ff212d2db81",
+      "edits": [
+        [
+          14,
+          2,
+          "  versionCode: 44\n  versionName: 2.1.0-perf.31\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/A.smali",
+      "before": "8f1b0dbcb9c1f2a47ad84adf86d43f79e91b880411a84d69c64577add5d83ee3",
+      "after": "ad432f3019819967c1dc71dd435fff6df9cbeb15eee12c23f13d78ee86a0a300",
+      "edits": [
+        [
+          217,
+          1,
+          "    invoke-static {}, Lcom/local/litereader/perf/DownloadSizeUi;->minimumToStart()J\n"
+        ],
+        [
+          220,
+          8,
+          ""
+        ],
+        [
+          245,
+          1,
+          "    const-string v5, \"开始下载前需要至少留出 \"\n"
+        ],
+        [
+          249,
+          15,
+          "    invoke-static {v6, v7}, Lcom/local/litereader/perf/DownloadSizeUi;->display(J)Ljava/lang/String;\n"
+        ],
+        [
+          273,
+          1,
+          "    invoke-static {v1, v2}, Lcom/local/litereader/perf/DownloadSizeUi;->display(J)Ljava/lang/String;\n"
+        ],
+        [
+          389,
+          0,
+          "    invoke-static {p1}, Lcom/local/litereader/android/TestNotificationPermission;->request(Landroid/app/Activity;)V\n\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/A0.smali",
+      "before": "d012cdf265d51dc0656c5ba08b8fbdfc642772ec6b8f959d93db9e1bd953a9de",
+      "after": "41e25397e0e8f004470ada434c488dabc366a845acb188f1efea8befdfc33f1d",
+      "edits": [
+        [
+          56,
+          0,
+          "    invoke-static {p1}, Lcom/local/litereader/perf/PrivacyRecents;->settingsChanged(Landroid/app/Activity;)V\n\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/E0.smali",
+      "before": "753c19e9854d05bb81d382506b7904a92a0bb1124bd5a358282558c67a041f04",
+      "after": "4e1c177612e0ffb33cfe29ec041367db490020d469575c20f84aac0dd7c1c895",
+      "edits": [
+        [
+          74,
+          0,
+          "    invoke-static {v2, v5}, Lcom/local/litereader/perf/TagFilter;->display(Landroid/content/Context;Ljava/util/List;)Ljava/util/ArrayList;\n\n    move-result-object v5\n\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/G.smali",
+      "before": "6dd625a22a0f47c0506f4fe8861752c1b60e12a4f7b82a8d058213e58fd64a1d",
+      "after": "c114581063f0d03d8e0595ee451ae01b5786e81245bfaa6bfecf149265102418",
+      "edits": [
+        [
+          272,
+          0,
+          "    .locals 4\n    const-string v2, \"page_decode\"\n    invoke-static {}, Lcom/local/litereader/perf/OnlineTrace;->now()J\n    move-result-wide v0\n    :try_start\n    invoke-static/range {p0 .. p1}, La/G;->qaTimed_c([BI)Landroid/graphics/Bitmap;\n    move-result-object v3\n    :try_end\n    .catchall {:try_start .. :try_end} :error\n    invoke-static {v2, v0, v1}, Lcom/local/litereader/perf/OnlineTrace;->ok(Ljava/lang/String;J)V\n    return-object v3\n    :error\n    move-exception v3\n    invoke-static {v2, v0, v1}, Lcom/local/litereader/perf/OnlineTrace;->error(Ljava/lang/String;J)V\n    throw v3\n.end method\n\n.method private static qaTimed_c([BI)Landroid/graphics/Bitmap;\n"
+        ],
+        [
+          1836,
+          0,
+          "    .locals 4\n    const-string v2, \"page_reorder\"\n    invoke-static {}, Lcom/local/litereader/perf/OnlineTrace;->now()J\n    move-result-wide v0\n    :try_start\n    invoke-static/range {p0 .. p1}, La/G;->qaTimed_w(ILandroid/graphics/Bitmap;)Landroid/graphics/Bitmap;\n    move-result-object v3\n    :try_end\n    .catchall {:try_start .. :try_end} :error\n    invoke-static {v2, v0, v1}, Lcom/local/litereader/perf/OnlineTrace;->ok(Ljava/lang/String;J)V\n    return-object v3\n    :error\n    move-exception v3\n    invoke-static {v2, v0, v1}, Lcom/local/litereader/perf/OnlineTrace;->error(Ljava/lang/String;J)V\n    throw v3\n.end method\n\n.method private static qaTimed_w(ILandroid/graphics/Bitmap;)Landroid/graphics/Bitmap;\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/I.smali",
+      "before": "ab114da477c63fd1efad8545046b6e1afb7b7e006cfe4c5ac2f90d8830d2fcad",
+      "after": "3d41c72e598f4fcdd87a25da30c84b6905e3ceafa4fda4e0b09a3f0c884d29e4",
+      "edits": [
+        [
+          98,
+          0,
+          "\n    invoke-static {p0}, Lcom/local/litereader/perf/AdaptiveImageBridge;->init(Landroid/content/Context;)V\n\n    invoke-static {}, Lcom/local/litereader/perf/AdaptiveImageBridge;->enableCoverLanes()V\n\n    invoke-static {}, Lcom/local/litereader/perf/AdaptiveImageBridge;->enableImagePriority()V\n    invoke-static {}, Lcom/local/litereader/perf/AdaptiveImageBridge;->enableReaderIdleRouting()V\n    invoke-static {}, Lcom/local/litereader/perf/AdaptiveImageBridge;->enableSharedImageScheduling()V\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/K0.smali",
+      "before": "2602962360a80dc5ecd12d706a6b87251c656fad37a78340c80500ec22d45788",
+      "after": "f4608d2cded2e0dcd1e730e18bb96d690efffda86e972a2b8a00122c55947f80",
+      "edits": [
+        [
+          78,
+          0,
+          "    const-string v3, \"today\"\n\n    invoke-virtual {v3, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z\n\n    move-result v1\n\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/M0.smali",
+      "before": "f2181a972ddc37d77d9cb5ef1061d220b93f973129262fa148fa1483fa441f0f",
+      "after": "c1ac535030ee4b5e7022e1a226b9e38a3e7254a846455334d541eb24a6577a7b",
+      "edits": [
+        [
+          407,
+          0,
+          "    invoke-static {v8}, Lcom/local/litereader/perf/ScrollingSearchPages;->invalidate(Landroid/widget/LinearLayout;)V\n\n"
+        ],
+        [
+          460,
+          6,
+          ""
+        ],
+        [
+          474,
+          3,
+          "    invoke-static/range {v3 .. v10}, Lcom/local/litereader/perf/ScrollingSearchPages;->start(Lcom/local/litereader/android/MainActivity;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Landroid/widget/LinearLayout;Landroid/widget/TextView;Landroid/widget/EditText;)V\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/P0.smali",
+      "before": "748ec98261a8545807260c132e995bfb58819a0a16a45447e43a549807382f88",
+      "after": "970c6332adc779b74545633a9e3a716717c21b96760f434695d67d88c064edce",
+      "edits": [
+        [
+          153,
+          1,
+          "    const-string v0, \"\\u5f00\\u542f\\u540e\\uff0c\\u6253\\u5f00 JMread \\u6216\\u56de\\u5230\\u524d\\u53f0\\u65f6\\uff0c\\u4f1a\\u68c0\\u67e5\\u6700\\u8fd1\\u4e09\\u5206\\u949f\\u5185\\u6700\\u540e\\u4e00\\u6761\\u526a\\u8d34\\u677f\\u6587\\u672c\\u3002\\u652f\\u6301\\u4e0e\\u5b57\\u6bcd\\u6216\\u6587\\u5b57\\u76f8\\u8fde\\u7684\\u6570\\u5b57\\uff0c\\u4f8b\\u5982\\u300cabc789456\\u300d\\u53ea\\u586b\\u300c789456\\u300d\\u3002\\u53ea\\u586b\\u5165\\u80fd\\u552f\\u4e00\\u786e\\u5b9a\\u7684\\u7f16\\u53f7\\uff0c\\u4e0d\\u8986\\u76d6\\u8f93\\u5165\\uff0c\\u4e5f\\u4e0d\\u4f1a\\u81ea\\u52a8\\u641c\\u7d22\\u3002\"\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/T0.smali",
+      "before": "420baf63e7b064b1481439c7129fe71990c4be8e77996421a36f1594c169ac46",
+      "after": "f05b99d1411c1d419d19942f88c6188773a6ff66ff0ea093024da4b0ca49a7d8",
+      "edits": [
+        [
+          56,
+          1,
+          "    invoke-static {v0, v2, v1}, Lcom/local/litereader/perf/TemplateAhead;->open(La/k0;Ljava/lang/String;Landroid/app/Activity;)Lb/c;\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/W0.smali",
+      "before": "b00370e3fbb1d9ea4d6459f27926d00a0d576d7feb999f330a4c2337598f0002",
+      "after": "4fae3959a3192b29ee6650e0c28646041c6f5354174cd442f24ae334c3c96b12",
+      "edits": [
+        [
+          147,
+          0,
+          "    .locals 0\n    invoke-virtual {p0, p1, p2, p2}, La/W0;->d(IZZ)V\n    return-void\n.end method\n\n.method public final d(IZZ)V\n"
+        ],
+        [
+          201,
+          0,
+          "    if-eqz p3, :goto_0\n    iget-object v0, p0, La/W0;->e:Lcom/local/litereader/android/ReaderActivity;\n    iget-object v0, v0, Lcom/local/litereader/android/ReaderActivity;->h:Ljava/util/concurrent/ExecutorService;\n    invoke-static {v0, p1}, Lcom/local/litereader/perf/ReaderDemand;->prioritize(Ljava/util/concurrent/ExecutorService;I)V\n"
+        ],
+        [
+          223,
+          1,
+          "    invoke-static {p2, v0, p1, p3}, Lcom/local/litereader/perf/ReaderDemand;->offer(Ljava/util/concurrent/ExecutorService;Ljava/lang/Runnable;IZ)Z\n    move-result v0\n    if-nez v0, :goto_0\n    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;\n    move-result-object v0\n    invoke-interface {v2, v0}, Ljava/util/Set;->remove(Ljava/lang/Object;)Z\n"
+        ],
+        [
+          467,
+          0,
+          "    invoke-static {v3}, Lcom/local/litereader/perf/PerfTrace;->firstImage(Ljava/lang/Object;)V\n\n    invoke-static {v3, p1}, Lcom/local/litereader/perf/ReaderGroups;->bound(Landroid/app/Activity;I)V\n\n"
+        ],
+        [
+          477,
+          4,
+          ""
+        ],
+        [
+          482,
+          4,
+          ""
+        ],
+        [
+          567,
+          1,
+          "    const/4 p3, 0x1\n    invoke-virtual {p0, p1, v2, p3}, La/W0;->d(IZZ)V\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/X0.smali",
+      "before": "477ef068d4dbf2d2427e737574b9a3cb4d7640642efd6462c5efbc6b3eae1cb2",
+      "after": "014aa5a6d7023123b2fba8be02b6c1c427acd56af5b23888b86c9e760755aa96",
+      "edits": [
+        [
+          622,
+          0,
+          "    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;\n    move-result-object p1\n    invoke-static {p1, p2, p3}, Lcom/local/litereader/perf/ReaderGroups;->scroll(Landroid/content/Context;II)V\n\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/Z.smali",
+      "before": "6d5ef3e38166b621690f096a64031b160b5abe1b75ef329a02f07f45de463547",
+      "after": "4a4f9895f08626b57a143322a1e7b319a499003f837d27c402400d69b35b7952",
+      "edits": [
+        [
+          63,
+          4,
+          ""
+        ],
+        [
+          68,
+          1,
+          ""
+        ],
+        [
+          71,
+          2,
+          "    invoke-static {v9, v6, v4, v8, v10}, Lcom/local/litereader/perf/ReaderRecovery;->decode(La/k0;Lb/c;ILandroid/app/Activity;I)Landroid/graphics/Bitmap;\n"
+        ],
+        [
+          243,
+          1,
+          "    invoke-static/range {v4 .. v11}, Lcom/local/litereader/perf/DownloadSizeUi;->download(Lb/a;Ljava/io/File;La/Y;JLa/W;Landroid/content/ContextWrapper;Z)Ljava/io/File;\n"
+        ],
+        [
+          253,
+          1,
+          "    invoke-static {v0, v6, v4}, Lcom/local/litereader/perf/MangaSizeUi;->completion(Landroid/content/Context;Ljava/lang/String;Ljava/io/File;)Ljava/lang/String;\n\n    move-result-object v8\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/a.1.smali",
+      "before": "9069a39cb1aec84310395654fbff08738f62aa61e74f0b329f1dc1cc5a4cb6dd",
+      "after": "449b83220c8e29835a6eb7b155dca4fb0bd790b1113a2569da5baea1dd21e128",
+      "edits": [
+        [
+          513,
+          17,
+          "    invoke-virtual {v4}, Lcom/local/litereader/android/AchievementActivity;->onBackPressed()V\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/d0.1.smali",
+      "before": "c90522dfc5d9daf4b977e42b8ed95ec09a41bc72dcaaf0ba06ca82f35748cba1",
+      "after": "311053c0f23732684e6775612442a5a0e69407b285532c13f72ddf8148e03911",
+      "edits": [
+        [
+          38,
+          7,
+          "    const-string v0, \"\"\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/e1.smali",
+      "before": "8f0ebaa9429d0e4c7b2fed965736bb8cd1a6c19d427c623cf879dde3ed440dfe",
+      "after": "bafa6c477ab61442ac8a5714b1056aab00f4e5d51b279eb5070bad265a6bf978",
+      "edits": [
+        [
+          1121,
+          19,
+          "    invoke-static {v0}, Lcom/local/litereader/perf/CardSizing;->shell(Landroid/view/View;)V\n"
+        ],
+        [
+          1163,
+          1,
+          "    invoke-static {p0}, Lcom/local/litereader/perf/CardSizing;->gap(Landroid/content/Context;)I\n"
+        ],
+        [
+          1277,
+          40,
+          "    invoke-static {p0}, Lcom/local/litereader/perf/CardSizing;->pageWidth(Landroid/content/Context;)I\n"
+        ],
+        [
+          1320,
+          1,
+          ""
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/k0.1.smali",
+      "before": "27a703364d6e53e5d99b357cd007f48c136d8f6397e66bfa6ab19bc067abb379",
+      "after": "c1840bba40227008dc98a1d50a799781fc3d0d0c838fdf4ede803e6abbdd5600",
+      "edits": [
+        [
+          734,
+          1,
+          "    const/4 v0, 0x0\n"
+        ],
+        [
+          736,
+          1,
+          "    invoke-static {p0, v0}, Lcom/local/litereader/perf/TagFilter;->parse(Lorg/json/JSONObject;Z)Ljava/util/ArrayList;\n"
+        ],
+        [
+          738,
+          1,
+          "    move-result-object v0\n"
+        ],
+        [
+          740,
+          90,
+          ""
+        ],
+        [
+          868,
+          1,
+          "    .locals 5\n"
+        ],
+        [
+          941,
+          0,
+          "    const/4 v4, -0x1\n\n"
+        ],
+        [
+          945,
+          0,
+          "\n    invoke-static {p0}, Lcom/local/litereader/perf/FeedCursor;->upstreamTotal(Ljava/lang/Object;)I\n\n    move-result v4\n"
+        ],
+        [
+          969,
+          1,
+          "    invoke-direct {v0, v1, v3, v4}, Lb/e;-><init>(Ljava/util/List;II)V\n"
+        ],
+        [
+          1729,
+          0,
+          "    .locals 4\n    const-string v2, \"image_http_attempt\"\n    invoke-static {}, Lcom/local/litereader/perf/OnlineTrace;->now()J\n    move-result-wide v0\n    :try_start\n    invoke-direct/range {p0 .. p1}, La/k0;->qaTimed_h(Ljava/lang/String;)[B\n    move-result-object v3\n    :try_end\n    .catchall {:try_start .. :try_end} :error\n    invoke-static {v2, v0, v1}, Lcom/local/litereader/perf/OnlineTrace;->ok(Ljava/lang/String;J)V\n    return-object v3\n    :error\n    move-exception v3\n    invoke-static {v2, v0, v1}, Lcom/local/litereader/perf/OnlineTrace;->error(Ljava/lang/String;J)V\n    throw v3\n.end method\n\n.method private qaTimed_h(Ljava/lang/String;)[B\n"
+        ],
+        [
+          1750,
+          1,
+          "    :try_start_1\n    invoke-static {p1}, Lcom/local/litereader/perf/AdaptiveImageBridge;->attach(Ljava/net/HttpURLConnection;)V\n"
+        ],
+        [
+          1752,
+          1,
+          "    invoke-static {}, Lcom/local/litereader/perf/AdaptiveImageBridge;->connectTimeout()I\n    move-result v2\n\n"
+        ],
+        [
+          1755,
+          1,
+          "    invoke-static {}, Lcom/local/litereader/perf/AdaptiveImageBridge;->readTimeout()I\n    move-result v2\n"
+        ],
+        [
+          1811,
+          1,
+          "    invoke-static {v0}, Lcom/local/litereader/perf/AdaptiveImageBridge;->readBody(Ljava/io/InputStream;)[B\n"
+        ],
+        [
+          2044,
+          2,
+          "    invoke-static {p0, v0}, Lcom/local/litereader/perf/AdaptiveImageBridge;->fetch(La/k0;Ljava/lang/String;)[B\n"
+        ],
+        [
+          2047,
+          102,
+          "    invoke-static {p1, v0}, La/G;->p(Ljava/lang/String;[B)V\n    return-object v0\n"
+        ],
+        [
+          2152,
+          0,
+          "    .locals 4\n    const-string v2, \"page_bytes\"\n    invoke-static {}, Lcom/local/litereader/perf/OnlineTrace;->now()J\n    move-result-wide v0\n    :try_start\n    invoke-direct/range {p0 .. p2}, La/k0;->qaTimed_j(Lb/c;I)[B\n    move-result-object v3\n    :try_end\n    .catchall {:try_start .. :try_end} :error\n    invoke-static {v2, v0, v1}, Lcom/local/litereader/perf/OnlineTrace;->ok(Ljava/lang/String;J)V\n    return-object v3\n    :error\n    move-exception v3\n    invoke-static {v2, v0, v1}, Lcom/local/litereader/perf/OnlineTrace;->error(Ljava/lang/String;J)V\n    throw v3\n.end method\n\n.method private qaTimed_j(Lb/c;I)[B\n"
+        ],
+        [
+          2181,
+          0,
+          "\n    invoke-static {}, Lcom/local/litereader/perf/ReaderRecovery;->freshPage()Z\n    move-result v4\n    if-nez v4, :cond_7\n"
+        ],
+        [
+          2373,
+          40,
+          "    invoke-static {v1, v0}, Lcom/local/litereader/perf/AdaptiveImageBridge;->fetch(La/k0;Ljava/lang/String;)[B\n"
+        ],
+        [
+          2414,
+          32,
+          ""
+        ],
+        [
+          2447,
+          1,
+          ""
+        ],
+        [
+          2449,
+          3,
+          ""
+        ],
+        [
+          2453,
+          33,
+          ""
+        ],
+        [
+          2733,
+          1,
+          "    const/4 v1, 0x1\n"
+        ],
+        [
+          2735,
+          5,
+          "    invoke-static {v2, v1}, Lcom/local/litereader/perf/TagFilter;->parse(Lorg/json/JSONObject;Z)Ljava/util/ArrayList;\n"
+        ],
+        [
+          2743,
+          7,
+          "    invoke-static {v2}, Lcom/local/litereader/perf/AlbumCharacters;->parse(Lorg/json/JSONObject;)Ljava/util/ArrayList;\n"
+        ],
+        [
+          2816,
+          0,
+          "    .locals 4\n    const-string v2, \"chapter_metadata\"\n    invoke-static {}, Lcom/local/litereader/perf/OnlineTrace;->now()J\n    move-result-wide v0\n    :try_start\n    invoke-direct/range {p0 .. p1}, La/k0;->qaTimed_m(Ljava/lang/String;)Lb/c;\n    move-result-object v3\n    :try_end\n    .catchall {:try_start .. :try_end} :error\n    invoke-static {v2, v0, v1}, Lcom/local/litereader/perf/OnlineTrace;->ok(Ljava/lang/String;J)V\n    return-object v3\n    :error\n    move-exception v3\n    invoke-static {v2, v0, v1}, Lcom/local/litereader/perf/OnlineTrace;->error(Ljava/lang/String;J)V\n    throw v3\n.end method\n\n.method private qaTimed_m(Ljava/lang/String;)Lb/c;\n"
+        ],
+        [
+          2825,
+          0,
+          "\n    invoke-static {p0, p1}, Lcom/local/litereader/perf/TemplateAhead;->begin(La/k0;Ljava/lang/String;)V\n"
+        ],
+        [
+          2869,
+          0,
+          "\n    invoke-static {v0}, Lcom/local/litereader/perf/ReaderRecovery;->requireImages(Lorg/json/JSONObject;)V\n"
+        ],
+        [
+          2951,
+          1,
+          "    sget-object v3, La/G;->a:Landroid/content/SharedPreferences;\n    invoke-static {p1}, La/k0;->c(Ljava/lang/String;)Ljava/lang/String;\n    move-result-object v5\n    sget-object v6, La/k0;->n:Ljava/lang/String;\n    invoke-static {v3, v5, v6}, Lcom/local/litereader/perf/OnlineReuse;->template(Landroid/content/SharedPreferences;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;\n    move-result-object v3\n    if-eqz v3, :qa_template_network\n    move-object v1, v3\n    goto :goto_0\n"
+        ],
+        [
+          2953,
+          1,
+          "    :qa_template_network\n    invoke-static {p0, p1, v0}, Lcom/local/litereader/perf/EarlyChapter;->start(La/k0;Ljava/lang/String;Lorg/json/JSONObject;)V\n"
+        ],
+        [
+          2955,
+          1,
+          "    invoke-static {p0, p1, v4}, Lcom/local/litereader/perf/TemplateAhead;->reply(La/k0;Ljava/lang/String;Ljava/util/Map;)La/h0;\n"
+        ],
+        [
+          2980,
+          0,
+          "\n    sget-object v3, La/G;->a:Landroid/content/SharedPreferences;\n    invoke-static {p1}, La/k0;->c(Ljava/lang/String;)Ljava/lang/String;\n    move-result-object v5\n    sget-object v6, La/k0;->n:Ljava/lang/String;\n    invoke-static {v3, v5, v6, v1}, Lcom/local/litereader/perf/OnlineReuse;->rememberTemplate(Landroid/content/SharedPreferences;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V\n"
+        ],
+        [
+          3111,
+          0,
+          "    const/4 v0, 0x0\n\n    invoke-direct {p0, p1, p2, p3, v0}, La/k0;->qaCategoryRequest(Ljava/lang/String;Ljava/lang/String;IZ)Lb/e;\n\n    move-result-object v0\n\n    return-object v0\n.end method\n\n.method public final qaDailyFresh()Lb/e;\n    .locals 4\n\n    const-string v0, \"mv\"\n\n    const-string v1, \"t\"\n\n    const/4 v2, 0x1\n\n    invoke-direct {p0, v0, v1, v2, v2}, La/k0;->qaCategoryRequest(Ljava/lang/String;Ljava/lang/String;IZ)Lb/e;\n\n    move-result-object v0\n\n    return-object v0\n.end method\n\n.method public final qaDailyFreshPage(I)Lb/e;\n    .locals 3\n\n    const-string v0, \"mv\"\n    const-string v1, \"t\"\n    const/4 v2, 0x1\n    invoke-direct {p0, v0, v1, p1, v2}, La/k0;->qaCategoryRequest(Ljava/lang/String;Ljava/lang/String;IZ)Lb/e;\n    move-result-object v0\n    return-object v0\n.end method\n\n.method public final qaMonthlyFresh()Lb/e;\n    .locals 4\n\n    const-string v0, \"mv\"\n\n    const-string v1, \"m\"\n\n    const/4 v2, 0x1\n\n    invoke-direct {p0, v0, v1, v2, v2}, La/k0;->qaCategoryRequest(Ljava/lang/String;Ljava/lang/String;IZ)Lb/e;\n\n    move-result-object v0\n\n    return-object v0\n.end method\n\n.method public final qaRankingFresh(Ljava/lang/String;Ljava/lang/String;I)Lb/e;\n    .locals 1\n\n    const/4 v0, 0x1\n\n    invoke-direct {p0, p1, p2, p3, v0}, La/k0;->qaCategoryRequest(Ljava/lang/String;Ljava/lang/String;IZ)Lb/e;\n\n    move-result-object v0\n\n    return-object v0\n.end method\n\n.method private qaCategoryRequest(Ljava/lang/String;Ljava/lang/String;IZ)Lb/e;\n    .locals 1\n\n"
+        ],
+        [
+          3184,
+          0,
+          "    if-eqz p4, :qa_cached_category\n\n    invoke-direct {p0, p1, p2}, La/k0;->qaDailyRequest(Ljava/lang/String;Ljava/util/Map;)Lorg/json/JSONObject;\n\n    move-result-object p1\n\n    goto :qa_category_result\n\n    :qa_cached_category\n"
+        ],
+        [
+          3187,
+          0,
+          "\n    :qa_category_result\n"
+        ],
+        [
+          3310,
+          1,
+          "    .locals 4\n    invoke-static {p1}, Lcom/local/litereader/perf/OnlineTrace;->api(Ljava/lang/String;)Ljava/lang/String;\n    move-result-object v2\n    invoke-static {}, Lcom/local/litereader/perf/OnlineTrace;->now()J\n    move-result-wide v0\n    const/4 v3, 0x0\n    :try_start\n    invoke-direct {p0, p1, p2, v3}, La/k0;->qaTimed_x(Ljava/lang/String;Ljava/util/Map;Z)Lorg/json/JSONObject;\n    move-result-object v3\n    :try_end\n    .catchall {:try_start .. :try_end} :error\n    invoke-static {v2, v0, v1}, Lcom/local/litereader/perf/OnlineTrace;->ok(Ljava/lang/String;J)V\n    return-object v3\n    :error\n    move-exception v3\n    invoke-static {v2, v0, v1}, Lcom/local/litereader/perf/OnlineTrace;->error(Ljava/lang/String;J)V\n    throw v3\n.end method\n\n.method private qaDailyRequest(Ljava/lang/String;Ljava/util/Map;)Lorg/json/JSONObject;\n    .locals 4\n    invoke-static {p1}, Lcom/local/litereader/perf/OnlineTrace;->api(Ljava/lang/String;)Ljava/lang/String;\n    move-result-object v2\n    invoke-static {}, Lcom/local/litereader/perf/OnlineTrace;->now()J\n    move-result-wide v0\n    const/4 v3, 0x1\n    :try_start\n    invoke-direct {p0, p1, p2, v3}, La/k0;->qaTimed_x(Ljava/lang/String;Ljava/util/Map;Z)Lorg/json/JSONObject;\n    move-result-object v3\n    :try_end\n    .catchall {:try_start .. :try_end} :error\n    invoke-static {v2, v0, v1}, Lcom/local/litereader/perf/OnlineTrace;->ok(Ljava/lang/String;J)V\n    return-object v3\n    :error\n    move-exception v3\n    invoke-static {v2, v0, v1}, Lcom/local/litereader/perf/OnlineTrace;->error(Ljava/lang/String;J)V\n    throw v3\n.end method\n\n.method private qaTimed_x(Ljava/lang/String;Ljava/util/Map;Z)Lorg/json/JSONObject;\n    .locals 10\n\n    move-object v9, p1\n"
+        ],
+        [
+          3418,
+          0,
+          "    if-nez p3, :qa_no_daily_cache\n\n"
+        ],
+        [
+          3422,
+          0,
+          "    :qa_no_daily_cache\n    move-wide v1, v6\n\n    goto :goto_1\n\n"
+        ],
+        [
+          3423,
+          0,
+          "    if-nez p3, :qa_no_daily_cache\n\n"
+        ],
+        [
+          3483,
+          0,
+          "    const/4 v7, 0x1\n    invoke-static {v9, v6, v7}, Lcom/local/litereader/perf/ReaderRecovery;->usableChapterCache(Ljava/lang/String;Lorg/json/JSONObject;Z)Z\n    move-result v7\n    if-eqz v7, :cond_9\n\n"
+        ],
+        [
+          3513,
+          0,
+          "    sget-object v6, La/G;->a:Landroid/content/SharedPreferences;\n    invoke-static {v6}, Lcom/local/litereader/perf/OnlineReuse;->freshProtocol(Landroid/content/SharedPreferences;)Ljava/lang/String;\n    move-result-object v6\n    if-eqz v6, :qa_config_network\n    sput-object v6, La/k0;->n:Ljava/lang/String;\n    goto :qa_config_ready\n\n    :qa_config_network\n"
+        ],
+        [
+          3527,
+          0,
+          "    :qa_config_ready\n"
+        ],
+        [
+          3608,
+          0,
+          "    const/4 v8, 0x0\n    invoke-static {v9, p2, v8}, Lcom/local/litereader/perf/ReaderRecovery;->usableChapterCache(Ljava/lang/String;Lorg/json/JSONObject;Z)Z\n    move-result v8\n    if-eqz v8, :cond_e\n\n"
+        ],
+        [
+          3666,
+          0,
+          "    .locals 4\n    invoke-static {p1}, Lcom/local/litereader/perf/OnlineTrace;->http(Ljava/lang/String;)Ljava/lang/String;\n    move-result-object v2\n    invoke-static {}, Lcom/local/litereader/perf/OnlineTrace;->now()J\n    move-result-wide v0\n    :try_start\n    invoke-direct/range {p0 .. p3}, La/k0;->qaTimed_y(Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;)La/h0;\n    move-result-object v3\n    :try_end\n    .catchall {:try_start .. :try_end} :error\n    invoke-static {v2, v0, v1}, Lcom/local/litereader/perf/OnlineTrace;->ok(Ljava/lang/String;J)V\n    return-object v3\n    :error\n    move-exception v3\n    invoke-static {v2, v0, v1}, Lcom/local/litereader/perf/OnlineTrace;->error(Ljava/lang/String;J)V\n    throw v3\n.end method\n\n.method private qaTimed_y(Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;)La/h0;\n"
+        ],
+        [
+          3913,
+          1,
+          "    invoke-static {}, Lcom/local/litereader/perf/TemplateAhead;->routeCheck()V\n"
+        ],
+        [
+          4028,
+          1,
+          "    invoke-static {}, Lcom/local/litereader/perf/TemplateAhead;->routeCheck()V\n"
+        ],
+        [
+          4213,
+          1,
+          "    const/4 v1, -0x2\n\n    invoke-direct {p3, p2, p1, v1}, Lb/e;-><init>(Ljava/util/List;II)V\n"
+        ],
+        [
+          4224,
+          0,
+          "\n.method public final qaSearchFresh(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;I)Lb/e;\n    .locals 2\n\n    new-instance v0, Ljava/util/LinkedHashMap;\n\n    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V\n\n    const-string v1, \"main_tag\"\n\n    invoke-static {p2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;\n\n    move-result-object p2\n\n    invoke-interface {v0, v1, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;\n\n    if-nez p1, :cond_0\n\n    const-string p1, \"\"\n\n    goto :goto_0\n\n    :cond_0\n    invoke-virtual {p1}, Ljava/lang/String;->trim()Ljava/lang/String;\n\n    move-result-object p1\n\n    :goto_0\n    const-string p2, \"search_query\"\n\n    invoke-interface {v0, p2, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;\n\n    const/4 p1, 0x1\n\n    invoke-static {p1, p5}, Ljava/lang/Math;->max(II)I\n\n    move-result p2\n\n    invoke-static {p2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;\n\n    move-result-object p2\n\n    const-string p5, \"page\"\n\n    invoke-interface {v0, p5, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;\n\n    const-string p2, \"mr\"\n\n    invoke-static {p3, p2}, La/k0;->f(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;\n\n    move-result-object p2\n\n    const-string p3, \"o\"\n\n    invoke-interface {v0, p3, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;\n\n    const-string p2, \"a\"\n\n    invoke-static {p4, p2}, La/k0;->f(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;\n\n    move-result-object p2\n\n    const-string p3, \"t\"\n\n    invoke-interface {v0, p3, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;\n\n    const-string p2, \"/search\"\n\n    invoke-direct {p0, p2, v0}, La/k0;->qaDailyRequest(Ljava/lang/String;Ljava/util/Map;)Lorg/json/JSONObject;\n\n    move-result-object p2\n\n    const-string p3, \"redirect_aid\"\n\n    invoke-virtual {p2, p3}, Lorg/json/JSONObject;->opt(Ljava/lang/String;)Ljava/lang/Object;\n\n    move-result-object p3\n\n    invoke-static {p3}, La/k0;->p(Ljava/lang/Object;)Ljava/lang/String;\n\n    move-result-object p3\n\n    invoke-virtual {p3}, Ljava/lang/String;->isEmpty()Z\n\n    move-result p4\n\n    if-nez p4, :cond_1\n\n    invoke-virtual {p0, p3}, La/k0;->l(Ljava/lang/String;)Lb/a;\n\n    move-result-object p2\n\n    new-instance p3, Lb/e;\n\n    new-instance p4, Lb/d;\n\n    const-string p5, \" / \"\n\n    iget-object v0, p2, Lb/a;->c:Ljava/util/List;\n\n    invoke-static {p5, v0}, Ljava/lang/String;->join(Ljava/lang/CharSequence;Ljava/lang/Iterable;)Ljava/lang/String;\n\n    move-result-object p5\n\n    iget-object v0, p2, Lb/a;->a:Ljava/lang/String;\n\n    iget-object v1, p2, Lb/a;->b:Ljava/lang/String;\n\n    iget-object p2, p2, Lb/a;->d:Ljava/util/List;\n\n    invoke-direct {p4, v0, v1, p5, p2}, Lb/d;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)V\n\n    filled-new-array {p4}, [Ljava/lang/Object;\n\n    move-result-object p2\n\n    new-instance p4, Ljava/util/ArrayList;\n\n    invoke-direct {p4, p1}, Ljava/util/ArrayList;-><init>(I)V\n\n    const/4 p5, 0x0\n\n    aget-object p2, p2, p5\n\n    invoke-static {p2}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;\n\n    invoke-virtual {p4, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z\n\n    invoke-static {p4}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;\n\n    move-result-object p2\n\n    const/4 v1, -0x2\n\n    invoke-direct {p3, p2, p1, v1}, Lb/e;-><init>(Ljava/util/List;II)V\n\n    return-object p3\n\n    :cond_1\n    invoke-static {p2}, La/k0;->r(Lorg/json/JSONObject;)Lb/e;\n\n    move-result-object p1\n\n    return-object p1\n.end method\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/m0.1.smali",
+      "before": "58d8d0375bfd5cb57a01a035de665419903ce4fa51e00d29e1d32e793759c59d",
+      "after": "80d2e24502a4da39c7aa68ddf59009fd74af3b3ebdf113b6e87527e41483c2f3",
+      "edits": [
+        [
+          292,
+          19,
+          "    invoke-static {v4, v2, p1, p3}, Lcom/local/litereader/perf/OfflineImages;->bind(Landroid/app/Activity;Landroid/widget/ImageView;Ljava/lang/String;I)V\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/p.1.smali",
+      "before": "d25294fa4d80d0f89276e821753b1c4fc8e461927c12dcd215f542130d32c937",
+      "after": "879787cf53896213b46a061501a627f4f9b5f83f0a3b383222ec1125b552335b",
+      "edits": [
+        [
+          259,
+          307,
+          "    .locals 0\n"
+        ],
+        [
+          568,
+          11,
+          ""
+        ],
+        [
+          752,
+          1,
+          "    .locals 2\n"
+        ],
+        [
+          756,
+          1,
+          "    move-result-object v0\n"
+        ],
+        [
+          758,
+          13,
+          "    invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;\n"
+        ],
+        [
+          774,
+          1,
+          "    const-string v1, \"selected_animal_theme\"\n"
+        ],
+        [
+          776,
+          1,
+          "    invoke-interface {v0, v1}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;\n"
+        ],
+        [
+          778,
+          1,
+          "    const-string v1, \"pending_launcher_theme\"\n"
+        ],
+        [
+          780,
+          1,
+          "    invoke-interface {v0, v1}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;\n"
+        ],
+        [
+          782,
+          1,
+          "    invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V\n"
+        ],
+        [
+          784,
+          10,
+          "    const/4 v1, -0x1\n"
+        ],
+        [
+          908,
+          1,
+          "    const-string v0, \"JMread-TestBuild\"\n"
+        ],
+        [
+          929,
+          1,
+          "    const-string v2, \"/JMread-TestBuild/\"\n"
+        ],
+        [
+          1557,
+          0,
+          "\n    move-object/from16 v22, v7\n"
+        ],
+        [
+          1575,
+          0,
+          "\n    move-result v7\n\n    invoke-static {v7}, Lcom/local/litereader/perf/DownloadSizeUi;->verifyJpeg(Z)V\n"
+        ],
+        [
+          1585,
+          0,
+          "\n    invoke-static/range {v22 .. v22}, Lcom/local/litereader/perf/DownloadSizeUi;->stored(Ljava/io/File;)V\n"
+        ],
+        [
+          1635,
+          0,
+          "\n    move-result-object v3\n\n    invoke-static {v3, v12}, Lcom/local/litereader/perf/DownloadSizeUi;->progress(Ljava/lang/String;I)Ljava/lang/String;\n"
+        ],
+        [
+          1904,
+          0,
+          "    move-object/from16 v3, p6\n\n    invoke-static {v3, v8}, Lcom/local/litereader/perf/DownloadSizeUi;->beforeExport(Landroid/content/ContextWrapper;Ljava/io/File;)V\n\n"
+        ],
+        [
+          1910,
+          1,
+          "    const-string v1, \"\\u6b63\\u5728\\u4fdd\\u5b58\\u5230\\u624b\\u673a Download/JMread-TestBuild/\"\n"
+        ],
+        [
+          2289,
+          1,
+          "    const-string v8, \" \\u00b7 Download/JMread-TestBuild/\"\n"
+        ],
+        [
+          2336,
+          1,
+          "    const-string v12, \"/JMread-TestBuild/\"\n"
+        ],
+        [
+          2624,
+          1,
+          "    const-string v7, \"JMread-TestBuild\"\n"
+        ],
+        [
+          2649,
+          1,
+          "    const-string v3, \"Unable to create Download/JMread-TestBuild/\"\n"
+        ],
+        [
+          3016,
+          1,
+          "    const-string v0, \"JMread-TestBuild\"\n"
+        ],
+        [
+          3049,
+          1,
+          "    const-string v2, \"/JMread-TestBuild/\"\n"
+        ],
+        [
+          3149,
+          1,
+          "    const-string v5, \"JMread-TestBuild\"\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/q0.1.smali",
+      "before": "b10b5db16f6daf858a4f714c5ae7a4265a2d8e90d5e81bc10156ddabd0606eaf",
+      "after": "04f3f4979646d3bbe41a59092b9f6835575a333f8c4c3026e28976981cf43c9a",
+      "edits": [
+        [
+          91,
+          1,
+          "    const-string v1, \"\\u5c06\\u540c\\u65f6\\u5220\\u9664\\u5e94\\u7528\\u5185\\u79bb\\u7ebf\\u6587\\u4ef6\\u548c\\u624b\\u673a Download/JMread-TestBuild/\"\n"
+        ],
+        [
+          170,
+          1,
+          "    const-string v0, \"com.local.litereader.testbuild.downloads\"\n"
+        ],
+        [
+          259,
+          1,
+          "    const-string v2, \"\\u6b63\\u5728\\u628a\\u65e7\\u4e0b\\u8f7d\\u540c\\u6b65\\u5230 Download/JMread-TestBuild/\"\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/t.1.smali",
+      "before": "78c96cc6eb306fb8e0105a97cbe91b74b3aeb9c80fe18f55e231f24877273fe4",
+      "after": "a7ad064c01b2a29ec4bbf4f0a282dc7b390013f7a7e80c6a87a92f7232517fa2",
+      "edits": [
+        [
+          284,
+          0,
+          "    invoke-static {v5, v4}, Lcom/local/litereader/perf/TagFilter;->display(Landroid/content/Context;Ljava/util/List;)Ljava/util/ArrayList;\n\n    move-result-object v4\n\n"
+        ],
+        [
+          290,
+          0,
+          "    invoke-static {v2, v4, v3}, Lcom/local/litereader/perf/RelatedRefresh;->beforeBatchRender(Landroid/widget/LinearLayout;Ljava/util/List;Ljava/lang/Exception;)I\n\n    move-result v0\n\n    if-gez v0, :qa_related_render\n\n    return-void\n\n    :qa_related_render\n    if-nez v0, :qa_related_append\n\n"
+        ],
+        [
+          292,
+          0,
+          "    :qa_related_append\n"
+        ],
+        [
+          353,
+          1,
+          "    invoke-static {v5}, Lcom/local/litereader/perf/CardSizing;->relatedW(Landroid/content/Context;)I\n"
+        ],
+        [
+          359,
+          1,
+          "    invoke-static {v5}, Lcom/local/litereader/perf/CardSizing;->relatedH(Landroid/content/Context;)I\n"
+        ],
+        [
+          373,
+          2,
+          ""
+        ],
+        [
+          379,
+          1,
+          "    invoke-static {v8, v12}, Lcom/local/litereader/perf/VisibleCovers;->defer(Landroid/view/View;Ljava/lang/Runnable;)V\n"
+        ],
+        [
+          431,
+          0,
+          "\n    iget-object v9, v6, Lb/d;->a:Ljava/lang/String;\n\n    invoke-static {v5, v8, v9}, Lcom/local/litereader/perf/MangaSizeUi;->card(Landroid/content/Context;Landroid/widget/LinearLayout;Ljava/lang/String;)V\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/v.1.smali",
+      "before": "9b17c1d21f603bc755eda00d199b3d862a833f16d576167a21dbf36a32d43161",
+      "after": "5a9c2cf07235def76f3c6dc0d48fa7a6ffd6bb71add2509300103af65bfc280d",
+      "edits": [
+        [
+          173,
+          1,
+          "    new-instance v11, Landroid/widget/LinearLayout$LayoutParams;\n\n    invoke-static {v1}, Lcom/local/litereader/perf/CardSizing;->detailW(Landroid/content/Context;)I\n"
+        ],
+        [
+          177,
+          31,
+          "    invoke-static {v1}, Lcom/local/litereader/perf/CardSizing;->detailH(Landroid/content/Context;)I\n"
+        ],
+        [
+          221,
+          2,
+          ""
+        ],
+        [
+          227,
+          1,
+          "    invoke-static {v7, v9}, Lcom/local/litereader/perf/VisibleCovers;->defer(Landroid/view/View;Ljava/lang/Runnable;)V\n"
+        ],
+        [
+          349,
+          11,
+          "    const-string v11, \" 个章节\"\n"
+        ],
+        [
+          380,
+          0,
+          "\n    invoke-static {v1, v12, v3}, Lcom/local/litereader/perf/MangaSizeUi;->detail(Landroid/content/Context;Landroid/widget/LinearLayout;Lb/a;)V\n"
+        ],
+        [
+          601,
+          17,
+          "    const/4 v7, -0x2\n"
+        ],
+        [
+          670,
+          0,
+          "\n    invoke-static {v5}, Lcom/local/litereader/perf/CardSizing;->detailsFooter(Landroid/widget/LinearLayout;)V\n"
+        ],
+        [
+          730,
+          0,
+          "\n    invoke-static {v5}, Lcom/local/litereader/perf/CardSizing;->detailsActions(Landroid/widget/LinearLayout;)V\n"
+        ],
+        [
+          804,
+          0,
+          "\n    invoke-static {v5}, Lcom/local/litereader/perf/CardSizing;->detailsActions(Landroid/widget/LinearLayout;)V\n"
+        ],
+        [
+          956,
+          0,
+          "    iget-object v0, v3, Lb/a;->qaCharacters:Ljava/util/List;\n\n    if-eqz v0, :qa_no_album_characters\n\n    invoke-interface {v0}, Ljava/util/List;->isEmpty()Z\n\n    move-result v0\n\n    if-nez v0, :qa_no_album_characters\n\n    iget-object v0, v1, Lcom/local/litereader/android/AlbumActivity;->a:Landroid/widget/LinearLayout;\n\n    const-string v4, \"\\u89d2\\u8272\"\n\n    invoke-static {v1, v4}, La/e1;->D(Landroid/content/Context;Ljava/lang/String;)Landroid/widget/TextView;\n\n    move-result-object v4\n\n    invoke-virtual {v0, v4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V\n\n    new-instance v0, Landroid/widget/HorizontalScrollView;\n\n    invoke-direct {v0, v1}, Landroid/widget/HorizontalScrollView;-><init>(Landroid/content/Context;)V\n\n    const/4 v4, 0x0\n\n    invoke-virtual {v0, v4}, Landroid/view/View;->setHorizontalScrollBarEnabled(Z)V\n\n    new-instance v5, Landroid/widget/LinearLayout;\n\n    invoke-direct {v5, v1}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V\n\n    invoke-virtual {v5, v4}, Landroid/widget/LinearLayout;->setOrientation(I)V\n\n    invoke-static {v1, v14}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v6\n\n    invoke-virtual {v5, v4, v4, v4, v6}, Landroid/view/View;->setPadding(IIII)V\n\n    iget-object v4, v3, Lb/a;->qaCharacters:Ljava/util/List;\n\n    invoke-interface {v4}, Ljava/util/List;->iterator()Ljava/util/Iterator;\n\n    move-result-object v4\n\n    :qa_actor_next\n    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z\n\n    move-result v6\n\n    if-eqz v6, :qa_actor_row_done\n\n    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;\n\n    move-result-object v6\n\n    check-cast v6, Ljava/lang/String;\n\n    const/4 v7, 0x0\n\n    invoke-virtual {v1, v6, v7}, Lcom/local/litereader/android/AlbumActivity;->g(Ljava/lang/String;I)Landroid/widget/Button;\n\n    move-result-object v6\n\n    invoke-virtual {v5, v6}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V\n\n    goto :qa_actor_next\n\n    :qa_actor_row_done\n    invoke-virtual {v0, v5}, Landroid/widget/HorizontalScrollView;->addView(Landroid/view/View;)V\n\n    iget-object v4, v1, Lcom/local/litereader/android/AlbumActivity;->a:Landroid/widget/LinearLayout;\n\n    invoke-virtual {v4, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V\n\n    :qa_no_album_characters\n"
+        ],
+        [
+          1283,
+          0,
+          "    move-object v10, v4\n\n"
+        ],
+        [
+          1313,
+          1,
+          "    invoke-static {v1, v10, v0, v4, v5}, Lcom/local/litereader/perf/RelatedRefresh;->bind(Landroid/app/Activity;Landroid/view/View;Landroid/widget/LinearLayout;Ljava/util/concurrent/Executor;Ljava/lang/Runnable;)V\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/w.1.smali",
+      "before": "1e87e62a987e6ae76f27b9847a8d55597c2fd55592ac6fc2015d6e70816b1e01",
+      "after": "fa623c440d001e06defd0f99c5445a9a340c34514ddcbc58d4dc6afd52ba8d82",
+      "edits": [
+        [
+          160,
+          1,
+          "    iget-object v2, v0, Lcom/local/litereader/android/ReaderActivity;->a:Landroid/widget/LinearLayout;\n"
+        ],
+        [
+          162,
+          1,
+          "    invoke-virtual {v2, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V\n\n    invoke-static {v0, v2}, Lcom/local/litereader/perf/ReaderRecovery;->retryButton(Landroid/app/Activity;Landroid/widget/LinearLayout;)V\n"
+        ],
+        [
+          395,
+          0,
+          "    invoke-static {v0, v1}, Lcom/local/litereader/perf/ReaderGroups;->open(Landroid/app/Activity;Lb/c;)V\n\n"
+        ],
+        [
+          484,
+          1,
+          "    const-string v4, \"\\u5df2\\u540c\\u6b65\\u5230 Download/JMread-TestBuild/\"\n"
+        ],
+        [
+          636,
+          8,
+          ""
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/x.1.smali",
+      "before": "8ab9edc23f8797ebd83708a1ad9509cc9f4f5dabab76c4189991ec1957dcf08d",
+      "after": "6a4f70bc87d8110ea01ac4b16165a1767f6b3c86ebd8659c6ad8888e2c83897d",
+      "edits": [
+        [
+          547,
+          0,
+          "    invoke-static {}, Lcom/local/litereader/perf/RelatedRefresh;->fresh()Z\n\n    move-result v3\n\n    if-eqz v3, :qa_related_cached_first\n\n    invoke-virtual/range {v17 .. v22}, La/k0;->qaSearchFresh(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;I)Lb/e;\n\n    move-result-object v3\n\n    invoke-static {}, Lcom/local/litereader/perf/RelatedRefresh;->freshReply()V\n\n    goto :qa_related_result_first\n\n    :qa_related_cached_first\n"
+        ],
+        [
+          550,
+          0,
+          "\n    :qa_related_result_first\n"
+        ],
+        [
+          629,
+          0,
+          "    invoke-static {}, Lcom/local/litereader/perf/RelatedRefresh;->fresh()Z\n\n    move-result v1\n\n    if-eqz v1, :qa_related_cached_page\n\n    invoke-virtual/range {v17 .. v22}, La/k0;->qaSearchFresh(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;I)Lb/e;\n\n    move-result-object v1\n\n    invoke-static {}, Lcom/local/litereader/perf/RelatedRefresh;->freshReply()V\n\n    goto :qa_related_result_page\n\n    :qa_related_cached_page\n"
+        ],
+        [
+          632,
+          0,
+          "\n    :qa_related_result_page\n"
+        ],
+        [
+          1015,
+          1,
+          "    new-instance v2, Ljava/util/ArrayList;\n\n    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V\n\n    new-instance v3, La/t;\n\n    invoke-direct {v3, v7, v5, v2, v0}, La/t;-><init>(Lcom/local/litereader/android/AlbumActivity;Landroid/widget/LinearLayout;Ljava/util/ArrayList;Ljava/lang/Exception;)V\n\n    invoke-static {v5, v1, v2, v0, v3}, Lcom/local/litereader/perf/RelatedRefresh;->acceptCandidates(Landroid/widget/LinearLayout;Ljava/util/List;Ljava/util/ArrayList;Ljava/lang/Exception;Ljava/lang/Runnable;)Z\n"
+        ],
+        [
+          1019,
+          1,
+          "    if-eqz v2, :qa_related_unbound_batch\n"
+        ],
+        [
+          1021,
+          1,
+          "    return-void\n"
+        ],
+        [
+          1023,
+          5,
+          "    :qa_related_unbound_batch\n    invoke-static {v7, v1}, Lcom/local/litereader/perf/TagFilter;->verifyAll(Landroid/content/Context;Ljava/util/List;)Ljava/util/ArrayList;\n"
+        ],
+        [
+          1031,
+          5,
+          ""
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/x0.1.smali",
+      "before": "840ee574763e5520f17397fb1e3d481a30a5a4c36104d72b12426d52fa43ddd6",
+      "after": "ef996b7ec82b316d135380ed04ffffa86edfe226b6b58aef09a3cec440996ae1",
+      "edits": [
+        [
+          48,
+          0,
+          "    invoke-static/range {p0 .. p0}, Lcom/local/litereader/perf/PerfTrace;->search(Ljava/lang/Object;)V\n\n"
+        ],
+        [
+          55,
+          0,
+          "\n    invoke-static/range {p0 .. p0}, Lcom/local/litereader/perf/PerfTrace;->queued(Ljava/lang/Object;)V\n"
+        ],
+        [
+          91,
+          1,
+          "    invoke-static {v11, v0}, Lcom/local/litereader/perf/TagFilter;->verify(Landroid/content/Context;Ljava/util/List;)Ljava/util/ArrayList;\n"
+        ],
+        [
+          109,
+          0,
+          "    invoke-static/range {p0 .. p0}, Lcom/local/litereader/perf/PerfTrace;->ready(Ljava/lang/Object;)V\n\n"
+        ],
+        [
+          122,
+          0,
+          "    invoke-static/range {p0 .. p0}, Lcom/local/litereader/perf/PerfTrace;->failed(Ljava/lang/Object;)V\n\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/y0.1.smali",
+      "before": "9b2ba68a6e4152a99e655cf3a31b7744b8accc65bb24187c713916853100c938",
+      "after": "848619154b60e39890cf61c1330f85cac62873a50fc573c02725cf0295175da3",
+      "edits": [
+        [
+          219,
+          1,
+          "    const-string v3, \"/JMread-TestBuild/%\"\n"
+        ],
+        [
+          255,
+          1,
+          "    const-string v3, \"JMread-TestBuild\"\n"
+        ],
+        [
+          309,
+          24,
+          ""
+        ],
+        [
+          345,
+          174,
+          ""
+        ]
+      ]
+    },
+    {
+      "path": "smali/a/z0.1.smali",
+      "before": "a1ad921ca3ea6e2086ca8e870b281853e363f1831f95e8b2c5234efd305d457b",
+      "after": "05603acd18c707e791aa9d679e7d7774cdf42e5a94a774a5a56db76a85d9eec2",
+      "edits": [
+        [
+          78,
+          0,
+          "    invoke-static/range {p0 .. p0}, Lcom/local/litereader/perf/PerfTrace;->home(Ljava/lang/Object;)V\n\n"
+        ],
+        [
+          85,
+          0,
+          "\n    invoke-static/range {p0 .. p0}, Lcom/local/litereader/perf/PerfTrace;->queued(Ljava/lang/Object;)V\n"
+        ],
+        [
+          299,
+          11,
+          ""
+        ],
+        [
+          347,
+          0,
+          "    invoke-static/range {p0 .. p0}, Lcom/local/litereader/perf/PerfTrace;->ready(Ljava/lang/Object;)V\n\n"
+        ],
+        [
+          372,
+          0,
+          "    invoke-static/range {p0 .. p0}, Lcom/local/litereader/perf/PerfTrace;->failed(Ljava/lang/Object;)V\n\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/b/a.smali",
+      "before": "bd0e9af334dd26bb3ee711800a2ef8038d302d5406fa6203f0b5313dcad8b778",
+      "after": "911175be911e82646cdb4a570809758d1a150e3ca59cc7636ce1f537395c8fd5",
+      "edits": [
+        [
+          24,
+          0,
+          ".field public final qaCharacters:Ljava/util/List;\n\n"
+        ],
+        [
+          45,
+          0,
+          "\n    iput-object p5, p0, Lb/a;->qaCharacters:Ljava/util/List;\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/b/e.smali",
+      "before": "95aa950e98f98a80a675f352514b049ab6f54f14f6f680268e4062b1ea541073",
+      "after": "e6d760424d4e8101b034558337483a2c3e3f8c6b1d878a68a09bacef6bd52000",
+      "edits": [
+        [
+          10,
+          0,
+          ".field public final qaTotal:I\n\n"
+        ],
+        [
+          13,
+          0,
+          "    .locals 1\n\n    const/4 v0, -0x1\n\n    invoke-direct {p0, p1, p2, v0}, Lb/e;-><init>(Ljava/util/List;II)V\n\n    return-void\n.end method\n\n.method public constructor <init>(Ljava/util/List;II)V\n"
+        ],
+        [
+          21,
+          0,
+          "    iput p3, p0, Lb/e;->qaTotal:I\n\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/com/local/litereader/android/AchievementActivity.smali",
+      "before": "d95ecf5e9be275967add98ced8f0243ded245968b8c9546243aab9ca9aa1647f",
+      "after": "ea020cbb6d01a4f2d68d3ea86e2c699cfaf3a33364601a88fddeb07ed45a6d79",
+      "edits": [
+        [
+          69,
+          2,
+          ""
+        ],
+        [
+          79,
+          15,
+          "    const-string p1, \"\\u5df2\\u6062\\u590d\\u9ed8\\u8ba4\\u4e3b\\u9898\"\n"
+        ],
+        [
+          104,
+          10,
+          ""
+        ],
+        [
+          142,
+          4,
+          ""
+        ],
+        [
+          156,
+          1,
+          "    invoke-interface {v5, v7}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;\n"
+        ],
+        [
+          158,
+          13,
+          ""
+        ],
+        [
+          174,
+          15,
+          ""
+        ],
+        [
+          202,
+          1,
+          "    const-string p1, \"\\u4e3b\\u9898\"\n"
+        ],
+        [
+          400,
+          13,
+          "    .locals 0\n"
+        ],
+        [
+          425,
+          0,
+          "\n    invoke-static/range {p0 .. p0}, Lcom/local/litereader/perf/PrivacyRecents;->attach(Landroid/app/Activity;)V\n"
+        ],
+        [
+          1285,
+          1,
+          "    .locals 0\n"
+        ],
+        [
+          1289,
+          22,
+          ""
+        ]
+      ]
+    },
+    {
+      "path": "smali/com/local/litereader/android/AlbumActivity.smali",
+      "before": "948fdcd2ad8b98e8da544e5d697f954409afb94322a13ad69a7ec896c8addce8",
+      "after": "24cce6e2613acd76a8b1cccab60c9880948257e06b4224725137b170acd0bca4",
+      "edits": [
+        [
+          85,
+          1,
+          "    .locals 1\n"
+        ],
+        [
+          87,
+          5,
+          "    invoke-static {p0, p1}, Lcom/local/litereader/perf/TagFilter;->matches(Ljava/lang/String;Ljava/util/List;)Z\n"
+        ],
+        [
+          95,
+          1,
+          "    return v0\n.end method\n"
+        ],
+        [
+          97,
+          1,
+          ".method public static d(Ljava/lang/String;)Ljava/lang/String;\n    .locals 1\n"
+        ],
+        [
+          99,
+          15,
+          "    invoke-static {p0}, Lcom/local/litereader/perf/TagFilter;->normalize(Ljava/lang/String;)Ljava/lang/String;\n"
+        ],
+        [
+          117,
+          60,
+          ""
+        ],
+        [
+          661,
+          0,
+          "    invoke-static/range {p0 .. p0}, Lcom/local/litereader/perf/PrivacyRecents;->attach(Landroid/app/Activity;)V\n\n"
+        ],
+        [
+          699,
+          1,
+          "    invoke-static {p0}, Lcom/local/litereader/perf/CardSizing;->gutter(Landroid/content/Context;)I\n"
+        ],
+        [
+          709,
+          1,
+          "    invoke-static {p0}, Lcom/local/litereader/perf/CardSizing;->gutter(Landroid/content/Context;)I\n"
+        ],
+        [
+          773,
+          1,
+          "    new-instance p1, Lcom/local/litereader/perf/RelatedScrollView;\n"
+        ],
+        [
+          775,
+          1,
+          "    invoke-direct {p1, p0}, Lcom/local/litereader/perf/RelatedScrollView;-><init>(Landroid/content/Context;)V\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/com/local/litereader/android/CustomBackgroundActivity.smali",
+      "before": "c16fbfa75f25da113c60a5ab41c9d19bfbe769f9654f1d4d0861e4d2e3e43cc6",
+      "after": "9b33d0ab11192141372cb1b41a7d3273edecda3a53b76351fcce99a2e1760d93",
+      "edits": [
+        [
+          363,
+          0,
+          "    invoke-static/range {p0 .. p0}, Lcom/local/litereader/perf/PrivacyRecents;->attach(Landroid/app/Activity;)V\n\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/com/local/litereader/android/LauncherActivity.smali",
+      "before": "17eb9279dbbb167d91962925a2b76e274c556deb5ace4f520ddbdd49a48b219b",
+      "after": "5dab5cce1b41c9b05afccb1cc933fd933c136bacd3c57006b42496ec011ae5dd",
+      "edits": [
+        [
+          21,
+          0,
+          "    invoke-static/range {p0 .. p0}, Lcom/local/litereader/perf/PrivacyRecents;->attach(Landroid/app/Activity;)V\n\n    invoke-static {p0}, Lcom/local/litereader/perf/PrivacyRecents;->returnToExistingTask(Landroid/app/Activity;)Z\n    move-result v0\n    if-nez v0, :qa_privacy_finish_launcher\n\n"
+        ],
+        [
+          33,
+          0,
+          "    :qa_privacy_finish_launcher\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/com/local/litereader/android/LocalReaderActivity.smali",
+      "before": "cac5a9bd4e636219816cff3c8295062aff8b1db2e15b52bdbb63ad3995726a1d",
+      "after": "8a086b2a400030d57e1b4dd28bf2bd8ad8efc6b032021e84d1bd310e665a688e",
+      "edits": [
+        [
+          92,
+          0,
+          "\n    invoke-static/range {p0 .. p0}, Lcom/local/litereader/perf/PrivacyRecents;->attach(Landroid/app/Activity;)V\n"
+        ],
+        [
+          359,
+          0,
+          "\n.method protected onDestroy()V\n    .locals 0\n    invoke-static {p0}, Lcom/local/litereader/perf/OfflineImages;->close(Landroid/app/Activity;)V\n    invoke-super {p0}, Landroid/app/Activity;->onDestroy()V\n    return-void\n.end method\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/com/local/litereader/android/MainActivity.smali",
+      "before": "e9a93caa9e8e10d79de39d8805a001bc6af4e40a15c4f211ec07fb2db566923c",
+      "after": "08ee8e541f2a42e23df43ef3bddc5012af719d2139710f23b78d397e0ce5d76b",
+      "edits": [
+        [
+          588,
+          8,
+          ""
+        ],
+        [
+          930,
+          1,
+          "    .locals 1\n"
+        ],
+        [
+          932,
+          10,
+          "    invoke-static {p0, p1}, Lcom/local/litereader/perf/TagFilter;->matches(Ljava/lang/String;Ljava/util/List;)Z\n"
+        ],
+        [
+          945,
+          1,
+          "    return v0\n.end method\n"
+        ],
+        [
+          947,
+          1,
+          ".method public static z(Ljava/lang/String;)Ljava/lang/String;\n    .locals 1\n\n    invoke-static {p0}, Lcom/local/litereader/perf/TagFilter;->normalize(Ljava/lang/String;)Ljava/lang/String;\n"
+        ],
+        [
+          951,
+          55,
+          ""
+        ],
+        [
+          1065,
+          1,
+          "    new-instance v0, Lcom/local/litereader/perf/PagedScrollView;\n"
+        ],
+        [
+          1067,
+          1,
+          "    invoke-direct {v0, p0}, Lcom/local/litereader/perf/PagedScrollView;-><init>(Landroid/content/Context;)V\n"
+        ],
+        [
+          1480,
+          36,
+          "    invoke-static {p0, p5}, Lcom/local/litereader/perf/TagFilter;->homeAll(Landroid/content/Context;Ljava/util/List;)Ljava/util/ArrayList;\n"
+        ],
+        [
+          1519,
+          182,
+          "    const/4 v0, 0x0\n"
+        ],
+        [
+          1941,
+          1,
+          "    const/4 v4, 0x0\n"
+        ],
+        [
+          2520,
+          1,
+          "    invoke-static {v0}, Lcom/local/litereader/perf/CardSizing;->gutter(Landroid/content/Context;)I\n"
+        ],
+        [
+          2530,
+          1,
+          "    invoke-static {v0}, Lcom/local/litereader/perf/CardSizing;->gutter(Landroid/content/Context;)I\n"
+        ],
+        [
+          3942,
+          1,
+          "    const-string v1, \"Download/JMread-TestBuild/\"\n"
+        ],
+        [
+          4022,
+          0,
+          "    move-object/from16 v0, p0\n\n    const-string v1, \"downloads\"\n\n    const-string v2, \"\"\n\n    const/4 v3, 0x0\n\n    invoke-static {v0, v1, v2, v3}, Lcom/local/litereader/perf/ScreenFlow;->enter(Lcom/local/litereader/android/MainActivity;Ljava/lang/String;Ljava/lang/String;I)V\n\n"
+        ],
+        [
+          4044,
+          1,
+          "    const/4 v4, 0x0\n"
+        ],
+        [
+          4235,
+          1,
+          "    invoke-static {v1}, Lcom/local/litereader/perf/CardSizing;->shelfW(Landroid/content/Context;)I\n"
+        ],
+        [
+          4241,
+          1,
+          "    invoke-static {v1}, Lcom/local/litereader/perf/CardSizing;->shelfH(Landroid/content/Context;)I\n"
+        ],
+        [
+          4265,
+          1,
+          "    invoke-static {v0, v8}, Lcom/local/litereader/perf/VisibleCovers;->defer(Landroid/view/View;Ljava/lang/Runnable;)V\n"
+        ],
+        [
+          4498,
+          0,
+          "    invoke-static {v15}, Lcom/local/litereader/perf/CardSizing;->shelf(Landroid/widget/LinearLayout;)V\n\n"
+        ],
+        [
+          4535,
+          1,
+          "    invoke-virtual {v1, v3}, Lcom/local/litereader/android/MainActivity;->B(Landroid/widget/LinearLayout;)V\n"
+        ],
+        [
+          4537,
+          1,
+          "    invoke-static {v1, v3, v4}, Lcom/local/litereader/perf/ShelfBatches;->downloads(Lcom/local/litereader/android/MainActivity;Landroid/widget/LinearLayout;[Ljava/io/File;)V\n"
+        ],
+        [
+          4539,
+          603,
+          "    return-void\n"
+        ],
+        [
+          5206,
+          0,
+          "    const-string v1, \"favorites\"\n\n    move-object/from16 v2, p1\n\n    const/4 v3, 0x0\n\n    invoke-static {v0, v1, v2, v3}, Lcom/local/litereader/perf/ScreenFlow;->enter(Lcom/local/litereader/android/MainActivity;Ljava/lang/String;Ljava/lang/String;I)V\n\n    move-object/from16 v0, p0\n\n"
+        ],
+        [
+          5214,
+          1,
+          "    const-string v3, \"\\u559c\\u6b22\\u548c\\u6536\\u85cf\\u4ec5\\u4fdd\\u5b58\\u5728\\u672c\\u673a\"\n"
+        ],
+        [
+          5341,
+          1,
+          "    invoke-virtual {v0, v2}, Lcom/local/litereader/android/MainActivity;->B(Landroid/widget/LinearLayout;)V\n"
+        ],
+        [
+          5343,
+          1,
+          "    invoke-static {v0, v2, v3, v1}, Lcom/local/litereader/perf/ShelfBatches;->favorites(Lcom/local/litereader/android/MainActivity;Landroid/widget/LinearLayout;Ljava/util/ArrayList;Ljava/lang/String;)V\n"
+        ],
+        [
+          5345,
+          2,
+          "    goto :qa_shelf_ready\n"
+        ],
+        [
+          5348,
+          366,
+          ""
+        ],
+        [
+          5717,
+          0,
+          "    :qa_shelf_ready\n"
+        ],
+        [
+          5724,
+          0,
+          "\n    move-object/from16 v0, p0\n\n    const-string v1, \"home\"\n\n    const-string v2, \"\"\n\n    const/4 v3, 0x0\n\n    invoke-static {v0, v1, v2, v3}, Lcom/local/litereader/perf/ScreenFlow;->enter(Lcom/local/litereader/android/MainActivity;Ljava/lang/String;Ljava/lang/String;I)V\n"
+        ],
+        [
+          5800,
+          0,
+          "\n    invoke-static {v7, v3}, Lcom/local/litereader/perf/ClipPaste;->bind(Landroid/app/Activity;Landroid/widget/EditText;)V\n"
+        ],
+        [
+          6405,
+          0,
+          "    move-object/from16 v0, p0\n\n    const-string v1, \"search\"\n\n    move-object/from16 v2, p1\n\n    move/from16 v3, p2\n\n    invoke-static {v0, v1, v2, v3}, Lcom/local/litereader/perf/ScreenFlow;->enter(Lcom/local/litereader/android/MainActivity;Ljava/lang/String;Ljava/lang/String;I)V\n\n"
+        ],
+        [
+          6443,
+          1,
+          "    const/4 v1, 0x0\n"
+        ],
+        [
+          6455,
+          1,
+          "    const/4 v3, 0x0\n"
+        ],
+        [
+          6470,
+          0,
+          "\n    invoke-static {v9, v14}, Lcom/local/litereader/perf/ClipPaste;->bind(Landroid/app/Activity;Landroid/widget/EditText;)V\n"
+        ],
+        [
+          6772,
+          0,
+          "    const-string v2, \"\"\n\n    const/4 v3, 0x0\n\n    invoke-static {v0, v1, v2, v3}, Lcom/local/litereader/perf/ScreenFlow;->enter(Lcom/local/litereader/android/MainActivity;Ljava/lang/String;Ljava/lang/String;I)V\n\n    move-object/from16 v0, p0\n\n    const-string v1, \"settings\"\n\n"
+        ],
+        [
+          6776,
+          1,
+          "    const/4 v2, 0x0\n"
+        ],
+        [
+          6790,
+          1,
+          "    const/4 v4, 0x0\n"
+        ],
+        [
+          6917,
+          1,
+          "    invoke-static {v0}, Lcom/local/litereader/perf/CardSizing;->previewW(Landroid/content/Context;)I\n"
+        ],
+        [
+          6923,
+          1,
+          "    invoke-static {v0}, Lcom/local/litereader/perf/CardSizing;->previewH(Landroid/content/Context;)I\n"
+        ],
+        [
+          6959,
+          10,
+          ""
+        ],
+        [
+          6973,
+          4,
+          ""
+        ],
+        [
+          6978,
+          8,
+          ""
+        ],
+        [
+          7284,
+          1,
+          "    const/4 v4, 0x0\n"
+        ],
+        [
+          7553,
+          1,
+          "    const/4 v4, 0x0\n"
+        ],
+        [
+          7615,
+          1,
+          "    const/4 v4, 0x0\n"
+        ],
+        [
+          7640,
+          0,
+          "\n    invoke-static {v0, v2, v3}, Lcom/local/litereader/perf/NoticeWindow;->addSettingsButton(Landroid/app/Activity;Landroid/widget/LinearLayout;Landroid/widget/TextView;)V\n"
+        ],
+        [
+          8493,
+          1,
+          "    invoke-static {p0}, Lcom/local/litereader/perf/CardSizing;->listW(Landroid/content/Context;)I\n"
+        ],
+        [
+          8499,
+          1,
+          "    invoke-static {p0}, Lcom/local/litereader/perf/CardSizing;->listH(Landroid/content/Context;)I\n"
+        ],
+        [
+          8527,
+          1,
+          "    invoke-static {v3, v6}, Lcom/local/litereader/perf/VisibleCovers;->defer(Landroid/view/View;Ljava/lang/Runnable;)V\n"
+        ],
+        [
+          8576,
+          0,
+          "    iget-object v7, p2, Lb/d;->a:Ljava/lang/String;\n\n"
+        ],
+        [
+          8604,
+          0,
+          "\n    invoke-static {p0, v3, v7}, Lcom/local/litereader/perf/MangaSizeUi;->card(Landroid/content/Context;Landroid/widget/LinearLayout;Ljava/lang/String;)V\n"
+        ],
+        [
+          9227,
+          0,
+          "    invoke-static {v1, v0}, Lcom/local/litereader/perf/ScreenFlow;->wireBottom(Landroid/view/View;Landroid/view/View;)V\n\n"
+        ],
+        [
+          9237,
+          0,
+          "    invoke-interface {p1}, Ljava/util/List;->isEmpty()Z\n\n    move-result v0\n\n    if-nez v0, :qa_no_daily_save\n\n"
+        ],
+        [
+          9242,
+          6,
+          ""
+        ],
+        [
+          9305,
+          0,
+          "    invoke-virtual {v0}, Lorg/json/JSONArray;->length()I\n\n    move-result v1\n\n    if-eqz v1, :qa_no_daily_save\n\n"
+        ],
+        [
+          9333,
+          0,
+          "    :qa_no_daily_save\n"
+        ],
+        [
+          9414,
+          0,
+          "\n    invoke-static/range {p0 .. p0}, Lcom/local/litereader/perf/PrivacyRecents;->attach(Landroid/app/Activity;)V\n"
+        ],
+        [
+          9555,
+          0,
+          "    invoke-static {p0}, Lcom/local/litereader/perf/NoticeWindow;->onDestroy(Landroid/app/Activity;)V\n\n    invoke-static {p0}, Lcom/local/litereader/perf/ScreenFlow;->forget(Lcom/local/litereader/android/MainActivity;)V\n\n"
+        ],
+        [
+          9556,
+          0,
+          "\n    return-void\n.end method\n\n.method public final onPause()V\n    .locals 0\n\n    invoke-super {p0}, Landroid/app/Activity;->onPause()V\n\n    invoke-static {p0}, Lcom/local/litereader/perf/ClipPaste;->onPause(Landroid/app/Activity;)V\n\n    invoke-static {p0}, Lcom/local/litereader/perf/ScreenFlow;->suspend(Lcom/local/litereader/android/MainActivity;)V\n\n    return-void\n.end method\n\n.method public final onBackPressed()V\n    .locals 0\n\n    invoke-static {p0}, Lcom/local/litereader/perf/ScreenFlow;->back(Lcom/local/litereader/android/MainActivity;)V\n"
+        ],
+        [
+          9576,
+          0,
+          "\n    invoke-static {p0}, Lcom/local/litereader/perf/ClipPaste;->onResume(Landroid/app/Activity;)V\n\n    invoke-static {p0}, Lcom/local/litereader/perf/NoticeWindow;->onResume(Landroid/app/Activity;)V\n"
+        ],
+        [
+          9605,
+          3,
+          "    invoke-static {p0}, Lcom/local/litereader/perf/ScreenFlow;->restore(Lcom/local/litereader/android/MainActivity;)V\n"
+        ],
+        [
+          9635,
+          6,
+          ""
+        ],
+        [
+          9692,
+          1,
+          "    .locals 0\n"
+        ],
+        [
+          9695,
+          22,
+          ""
+        ],
+        [
+          9726,
+          18,
+          "    invoke-static {p0, p1}, Lcom/local/litereader/perf/ClipPaste;->onWindowFocusChanged(Landroid/app/Activity;Z)V\n"
+        ],
+        [
+          9749,
+          1,
+          "    .locals 1\n"
+        ],
+        [
+          9751,
+          3,
+          "    invoke-static {p0, p1}, Lcom/local/litereader/perf/TagFilter;->display(Landroid/content/Context;Ljava/util/List;)Ljava/util/ArrayList;\n"
+        ],
+        [
+          9757,
+          202,
+          "    return-object v0\n"
+        ],
+        [
+          9962,
+          1,
+          "    .locals 1\n"
+        ],
+        [
+          9964,
+          7,
+          "    invoke-static {p0, p1}, Lcom/local/litereader/perf/TagFilter;->verifyAll(Landroid/content/Context;Ljava/util/List;)Ljava/util/ArrayList;\n"
+        ],
+        [
+          9974,
+          152,
+          "    return-object v0\n"
+        ],
+        [
+          10256,
+          1,
+          "    .locals 1\n"
+        ],
+        [
+          10258,
+          1,
+          "    invoke-static {p0, p1}, Lcom/local/litereader/perf/TagFilter;->blockedQuery(Landroid/content/Context;Ljava/lang/String;)Z\n"
+        ],
+        [
+          10260,
+          1,
+          "    move-result v0\n"
+        ],
+        [
+          10262,
+          47,
+          "    return v0\n"
+        ],
+        [
+          10392,
+          1,
+          "    const-string v1, \"/JMread-TestBuild/\"\n"
+        ],
+        [
+          10446,
+          0,
+          "\n    move/from16 v1, p3\n\n    invoke-static {v8, v4, v2}, Lcom/local/litereader/perf/PagedScrollView;->bindHome(Lcom/local/litereader/android/MainActivity;Landroid/widget/LinearLayout;Ljava/lang/String;)V\n\n    invoke-static {v8, v4, v2, v1}, Lcom/local/litereader/perf/DailyRefresh;->maybeLoad(Lcom/local/litereader/android/MainActivity;Landroid/widget/LinearLayout;Ljava/lang/String;Z)Z\n\n    move-result v0\n\n    if-eqz v0, :qa_other_period\n\n    return-void\n\n    :qa_other_period\n    invoke-static {v4}, Lcom/local/litereader/perf/PerfTrace;->homeCache(Ljava/lang/Object;)V\n"
+        ],
+        [
+          10570,
+          1,
+          "    invoke-static/range {p1 .. p1}, Lcom/local/litereader/perf/PerfTrace;->forget(Ljava/lang/Object;)V\n"
+        ],
+        [
+          10572,
+          211,
+          ""
+        ],
+        [
+          10809,
+          0,
+          "\n.method public final qaShelfCard(Landroid/widget/LinearLayout;Ljava/lang/String;La/l0;)V\n    .locals 17\n\n    move-object/from16 v0, p0\n    move-object/from16 v2, p1\n    move-object/from16 v1, p2\n    move-object/from16 v5, p3\n    const/4 v4, 0x0\n    const/4 v9, 0x1\n    const/4 v10, -0x2\n    const/4 v11, 0x2\n\n    invoke-static/range {p0 .. p0}, La/e1;->g(Landroid/content/Context;)Landroid/widget/LinearLayout;\n\n    move-result-object v6\n\n    invoke-virtual {v6, v4}, Landroid/widget/LinearLayout;->setOrientation(I)V\n\n    const/16 v7, 0x10\n\n    invoke-virtual {v6, v7}, Landroid/widget/LinearLayout;->setGravity(I)V\n\n    const/16 v7, 0xc\n\n    invoke-static {v0, v7}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v12\n\n    invoke-static {v0, v7}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v13\n\n    invoke-static {v0, v7}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v14\n\n    invoke-static {v0, v7}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v15\n\n    invoke-virtual {v6, v12, v13, v14, v15}, Landroid/view/View;->setPadding(IIII)V\n\n    iget-boolean v12, v0, Lcom/local/litereader/android/MainActivity;->d:Z\n\n    if-nez v12, :cond_2\n\n    new-instance v12, Landroid/widget/ImageView;\n\n    invoke-direct {v12, v0}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V\n\n    sget-object v13, Landroid/widget/ImageView$ScaleType;->CENTER_CROP:Landroid/widget/ImageView$ScaleType;\n\n    invoke-virtual {v12, v13}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V\n\n    const/16 v13, 0x46\n\n    const/16 v14, 0xff\n\n    invoke-static {v13, v14, v14, v14}, Landroid/graphics/Color;->argb(IIII)I\n\n    move-result v13\n\n    invoke-static {v13, v7, v0}, La/e1;->C(IILandroid/content/Context;)Landroid/graphics/drawable/GradientDrawable;\n\n    move-result-object v13\n\n    invoke-virtual {v12, v13}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V\n\n    invoke-virtual {v12, v9}, Landroid/view/View;->setClipToOutline(Z)V\n\n    new-instance v13, Landroid/widget/LinearLayout$LayoutParams;\n\n    const/16 v14, 0x3a\n\n    invoke-static {v0}, Lcom/local/litereader/perf/CardSizing;->shelfW(Landroid/content/Context;)I\n\n    move-result v14\n\n    const/16 v15, 0x4e\n\n    invoke-static {v0}, Lcom/local/litereader/perf/CardSizing;->shelfH(Landroid/content/Context;)I\n\n    move-result v15\n\n    invoke-direct {v13, v14, v15}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V\n\n    invoke-static {v0, v7}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v14\n\n    iput v14, v13, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I\n\n    invoke-virtual {v6, v12, v13}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V\n\n    iget-object v13, v5, La/l0;->a:Ljava/lang/String;\n\n    invoke-virtual {v12, v13}, Landroid/view/View;->setTag(Ljava/lang/Object;)V\n\n    sget-object v14, La/I;->c:Ljava/util/concurrent/ExecutorService;\n\n    new-instance v15, La/x;\n\n    const/4 v7, 0x5\n\n    invoke-direct {v15, v0, v13, v12, v7}, La/x;-><init>(Landroid/app/Activity;Ljava/lang/Object;Ljava/lang/Object;I)V\n\n    invoke-static {v12, v15}, Lcom/local/litereader/perf/VisibleCovers;->defer(Landroid/view/View;Ljava/lang/Runnable;)V\n\n    :cond_2\n    invoke-static/range {p0 .. p0}, La/e1;->k(Landroid/content/Context;)Landroid/widget/LinearLayout;\n\n    move-result-object v7\n\n    iget-object v12, v5, La/l0;->b:Ljava/lang/String;\n\n    const/high16 v13, 0x41600000    # 14.0f\n\n    sget v14, La/e1;->c:I\n\n    invoke-static {v0, v12, v13, v14}, La/e1;->H(Landroid/content/Context;Ljava/lang/String;FI)Landroid/widget/TextView;\n\n    move-result-object v12\n\n    sget-object v13, Landroid/graphics/Typeface;->DEFAULT:Landroid/graphics/Typeface;\n\n    invoke-virtual {v12, v13, v9}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;I)V\n\n    invoke-virtual {v12, v11}, Landroid/widget/TextView;->setMaxLines(I)V\n\n    sget-object v13, Landroid/text/TextUtils$TruncateAt;->END:Landroid/text/TextUtils$TruncateAt;\n\n    invoke-virtual {v12, v13}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V\n\n    new-instance v14, Landroid/widget/LinearLayout$LayoutParams;\n\n    const/4 v15, -0x1\n\n    invoke-direct {v14, v15, v10}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V\n\n    invoke-virtual {v7, v12, v14}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V\n\n    new-instance v12, Ljava/lang/StringBuilder;\n\n    const-string v14, \"JM\"\n\n    invoke-direct {v12, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V\n\n    iget-object v14, v5, La/l0;->a:Ljava/lang/String;\n\n    invoke-virtual {v12, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;\n\n    iget-object v14, v5, La/l0;->c:Ljava/lang/String;\n\n    invoke-virtual {v14}, Ljava/lang/String;->isEmpty()Z\n\n    move-result v16\n\n    if-eqz v16, :cond_3\n\n    const-string v14, \"\"\n\n    goto :goto_2\n\n    :cond_3\n    const-string v11, \" \\u00b7 \"\n\n    invoke-virtual {v11, v14}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;\n\n    move-result-object v14\n\n    :goto_2\n    invoke-virtual {v12, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;\n\n    invoke-virtual {v12}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;\n\n    move-result-object v11\n\n    sget v12, La/e1;->d:I\n\n    const/high16 v14, 0x41400000    # 12.0f\n\n    invoke-static {v0, v11, v14, v12}, La/e1;->H(Landroid/content/Context;Ljava/lang/String;FI)Landroid/widget/TextView;\n\n    move-result-object v11\n\n    const/4 v12, 0x6\n\n    invoke-static {v0, v12}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v8\n\n    invoke-virtual {v11, v4, v8, v4, v4}, Landroid/widget/TextView;->setPadding(IIII)V\n\n    invoke-virtual {v11, v9}, Landroid/widget/TextView;->setMaxLines(I)V\n\n    invoke-virtual {v11, v13}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V\n\n    new-instance v8, Landroid/widget/LinearLayout$LayoutParams;\n\n    invoke-direct {v8, v15, v10}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V\n\n    invoke-virtual {v7, v11, v8}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V\n\n    new-instance v8, Landroid/widget/LinearLayout$LayoutParams;\n\n    const/high16 v11, 0x3f800000    # 1.0f\n\n    invoke-direct {v8, v4, v10, v11}, Landroid/widget/LinearLayout$LayoutParams;-><init>(IIF)V\n\n    invoke-virtual {v6, v7, v8}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V\n\n    invoke-static/range {p0 .. p0}, La/e1;->k(Landroid/content/Context;)Landroid/widget/LinearLayout;\n\n    move-result-object v7\n\n    const/16 v8, 0x11\n\n    invoke-virtual {v7, v8}, Landroid/widget/LinearLayout;->setGravity(I)V\n\n    const-string v8, \"\\u67e5\\u770b\"\n\n    invoke-static {v0, v8, v4}, La/e1;->f(Landroid/content/Context;Ljava/lang/String;Z)Landroid/widget/Button;\n\n    move-result-object v8\n\n    invoke-virtual {v8, v14}, Landroid/widget/TextView;->setTextSize(F)V\n\n    const/16 v11, 0xa\n\n    invoke-static {v0, v11}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v13\n\n    invoke-static {v0, v12}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v15\n\n    invoke-static {v0, v11}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v10\n\n    invoke-static {v0, v12}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v9\n\n    invoke-virtual {v8, v13, v15, v10, v9}, Landroid/view/View;->setPadding(IIII)V\n\n    new-instance v9, La/p0;\n\n    invoke-direct {v9, v0, v5, v4}, La/p0;-><init>(Lcom/local/litereader/android/MainActivity;La/l0;I)V\n\n    invoke-virtual {v8, v9}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V\n\n    const-string v9, \"\\u79fb\\u9664\"\n\n    invoke-static {v0, v9, v4}, La/e1;->f(Landroid/content/Context;Ljava/lang/String;Z)Landroid/widget/Button;\n\n    move-result-object v9\n\n    invoke-virtual {v9, v14}, Landroid/widget/TextView;->setTextSize(F)V\n\n    invoke-static {v0, v11}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v10\n\n    invoke-static {v0, v12}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v13\n\n    invoke-static {v0, v11}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v11\n\n    invoke-static {v0, v12}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v12\n\n    invoke-virtual {v9, v10, v13, v11, v12}, Landroid/view/View;->setPadding(IIII)V\n\n    sget v10, La/e1;->f:I\n\n    invoke-virtual {v9, v10}, Landroid/widget/TextView;->setTextColor(I)V\n\n    new-instance v10, La/L0;\n\n    const/4 v11, 0x1\n\n    invoke-direct {v10, v0, v1, v5, v11}, La/L0;-><init>(Landroid/view/KeyEvent$Callback;Ljava/lang/Object;Ljava/lang/Object;I)V\n\n    invoke-virtual {v9, v10}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V\n\n    invoke-virtual {v7, v8}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V\n\n    new-instance v8, Landroid/widget/LinearLayout$LayoutParams;\n\n    const/4 v10, -0x2\n\n    invoke-direct {v8, v10, v10}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V\n\n    const/4 v11, 0x4\n\n    invoke-static {v0, v11}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v11\n\n    iput v11, v8, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I\n\n    invoke-virtual {v7, v9, v8}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V\n\n    new-instance v8, Landroid/widget/LinearLayout$LayoutParams;\n\n    invoke-direct {v8, v10, v10}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V\n\n    const/16 v9, 0x8\n\n    invoke-static {v0, v9}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v10\n\n    iput v10, v8, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I\n\n    invoke-virtual {v6, v7, v8}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V\n\n    const/4 v7, 0x1\n\n    invoke-virtual {v6, v7}, Landroid/view/View;->setClickable(Z)V\n\n    new-instance v8, La/Y0;\n\n    invoke-direct {v8}, Ljava/lang/Object;-><init>()V\n\n    invoke-virtual {v6, v8}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V\n\n    new-instance v8, La/p0;\n\n    invoke-direct {v8, v0, v5, v7}, La/p0;-><init>(Lcom/local/litereader/android/MainActivity;La/l0;I)V\n\n    invoke-virtual {v6, v8}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V\n\n    new-instance v5, Landroid/widget/LinearLayout$LayoutParams;\n\n    const/4 v8, -0x2\n\n    const/4 v10, -0x1\n\n    invoke-direct {v5, v10, v8}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V\n\n    const/16 v10, 0xc\n\n    invoke-static {v0, v10}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v10\n\n    iput v10, v5, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I\n\n    invoke-static {v6}, Lcom/local/litereader/perf/CardSizing;->shelf(Landroid/widget/LinearLayout;)V\n\n    invoke-virtual {v2, v6, v5}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V\n\n    return-void\n.end method\n\n.method public final qaDownloadCard(Landroid/widget/LinearLayout;Ljava/io/File;)V\n    .locals 18\n\n    move-object/from16 v1, p0\n    move-object/from16 v3, p1\n    move-object/from16 v7, p2\n    const-string v2, \"\"\n    const-string v12, \"JM\"\n\n    invoke-static/range {p0 .. p0}, La/e1;->g(Landroid/content/Context;)Landroid/widget/LinearLayout;\n\n    move-result-object v8\n\n    const/4 v9, 0x0\n\n    invoke-virtual {v8, v9}, Landroid/widget/LinearLayout;->setOrientation(I)V\n\n    const/16 v9, 0x10\n\n    invoke-virtual {v8, v9}, Landroid/widget/LinearLayout;->setGravity(I)V\n\n    const/16 v11, 0xc\n\n    invoke-static {v1, v11}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v0\n\n    invoke-static {v1, v11}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v13\n\n    invoke-static {v1, v11}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v14\n\n    invoke-static {v1, v11}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v15\n\n    invoke-virtual {v8, v0, v13, v14, v15}, Landroid/view/View;->setPadding(IIII)V\n\n    sget-object v0, Lcom/local/litereader/android/MainActivity;->G:Ljava/util/regex/Pattern;\n\n    invoke-virtual {v7}, Ljava/io/File;->getName()Ljava/lang/String;\n\n    move-result-object v11\n\n    invoke-virtual {v0, v11}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;\n\n    move-result-object v11\n\n    invoke-virtual {v11}, Ljava/util/regex/Matcher;->matches()Z\n\n    move-result v0\n\n    if-eqz v0, :cond_a\n\n    const/4 v13, 0x1\n\n    invoke-virtual {v11, v13}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;\n\n    move-result-object v0\n\n    move-object v13, v0\n\n    goto :goto_8\n\n    :cond_a\n    move-object v13, v2\n\n    :goto_8\n    new-instance v0, Ljava/io/File;\n\n    const-string v14, \".jmread-name\"\n\n    invoke-direct {v0, v7, v14}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V\n\n    invoke-virtual {v0}, Ljava/io/File;->isFile()Z\n\n    move-result v14\n\n    if-nez v14, :cond_b\n\n    move-object v0, v2\n\n    goto :goto_a\n\n    :cond_b\n    const-wide/16 v14, 0x1000\n\n    invoke-virtual {v0}, Ljava/io/File;->length()J\n\n    move-result-wide v9\n\n    invoke-static {v14, v15, v9, v10}, Ljava/lang/Math;->min(JJ)J\n\n    move-result-wide v9\n\n    long-to-int v9, v9\n\n    new-array v9, v9, [B\n\n    :try_start_0\n    new-instance v10, Ljava/io/FileInputStream;\n\n    invoke-direct {v10, v0}, Ljava/io/FileInputStream;-><init>(Ljava/io/File;)V\n    :try_end_0\n    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0\n\n    :try_start_1\n    invoke-virtual {v10, v9}, Ljava/io/FileInputStream;->read([B)I\n\n    move-result v0\n    :try_end_1\n    .catchall {:try_start_1 .. :try_end_1} :catchall_0\n\n    if-gtz v0, :cond_c\n\n    :try_start_2\n    invoke-virtual {v10}, Ljava/io/FileInputStream;->close()V\n    :try_end_2\n    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0\n\n    :catch_0\n    move-object v0, v2\n\n    goto :goto_a\n\n    :cond_c\n    :try_start_3\n    new-instance v14, Ljava/lang/String;\n\n    sget-object v15, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;\n\n    const/4 v5, 0x0\n\n    invoke-direct {v14, v9, v5, v0, v15}, Ljava/lang/String;-><init>([BIILjava/nio/charset/Charset;)V\n\n    invoke-virtual {v14}, Ljava/lang/String;->trim()Ljava/lang/String;\n\n    move-result-object v0\n    :try_end_3\n    .catchall {:try_start_3 .. :try_end_3} :catchall_0\n\n    :try_start_4\n    invoke-virtual {v10}, Ljava/io/FileInputStream;->close()V\n    :try_end_4\n    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_0\n\n    goto :goto_a\n\n    :catchall_0\n    move-exception v0\n\n    move-object v5, v0\n\n    :try_start_5\n    invoke-virtual {v10}, Ljava/io/FileInputStream;->close()V\n    :try_end_5\n    .catchall {:try_start_5 .. :try_end_5} :catchall_1\n\n    goto :goto_9\n\n    :catchall_1\n    move-exception v0\n\n    move-object v9, v0\n\n    :try_start_6\n    invoke-virtual {v5, v9}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V\n\n    :goto_9\n    throw v5\n    :try_end_6\n    .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_6} :catch_0\n\n    :goto_a\n    invoke-virtual {v0}, Ljava/lang/String;->length()I\n\n    move-result v5\n\n    const/4 v9, 0x0\n\n    :goto_b\n    if-ge v9, v5, :cond_e\n\n    invoke-virtual {v0, v9}, Ljava/lang/String;->codePointAt(I)I\n\n    move-result v10\n\n    invoke-static {v10}, Ljava/lang/Character;->isWhitespace(I)Z\n\n    move-result v14\n\n    if-nez v14, :cond_d\n\n    goto :goto_d\n\n    :cond_d\n    invoke-static {v10}, Ljava/lang/Character;->charCount(I)I\n\n    move-result v10\n\n    add-int/2addr v9, v10\n\n    goto :goto_b\n\n    :cond_e\n    invoke-virtual {v11}, Ljava/util/regex/Matcher;->matches()Z\n\n    move-result v0\n\n    if-eqz v0, :cond_10\n\n    const/4 v5, 0x2\n\n    invoke-virtual {v11, v5}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;\n\n    move-result-object v0\n\n    if-eqz v0, :cond_10\n\n    invoke-virtual {v11, v5}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;\n\n    move-result-object v0\n\n    invoke-virtual {v0}, Ljava/lang/String;->length()I\n\n    move-result v9\n\n    const/4 v10, 0x0\n\n    :goto_c\n    if-ge v10, v9, :cond_10\n\n    invoke-virtual {v0, v10}, Ljava/lang/String;->codePointAt(I)I\n\n    move-result v14\n\n    invoke-static {v14}, Ljava/lang/Character;->isWhitespace(I)Z\n\n    move-result v15\n\n    if-nez v15, :cond_f\n\n    invoke-virtual {v11, v5}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;\n\n    move-result-object v0\n\n    invoke-virtual {v0}, Ljava/lang/String;->trim()Ljava/lang/String;\n\n    move-result-object v0\n\n    goto :goto_d\n\n    :cond_f\n    invoke-static {v14}, Ljava/lang/Character;->charCount(I)I\n\n    move-result v5\n\n    add-int/2addr v10, v5\n\n    const/4 v5, 0x2\n\n    goto :goto_c\n\n    :cond_10\n    invoke-virtual {v7}, Ljava/io/File;->getName()Ljava/lang/String;\n\n    move-result-object v0\n\n    :goto_d\n    iget-boolean v5, v1, Lcom/local/litereader/android/MainActivity;->d:Z\n\n    if-nez v5, :cond_11\n\n    new-instance v5, Landroid/widget/ImageView;\n\n    invoke-direct {v5, v1}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V\n\n    sget-object v9, Landroid/widget/ImageView$ScaleType;->CENTER_CROP:Landroid/widget/ImageView$ScaleType;\n\n    invoke-virtual {v5, v9}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V\n\n    const/16 v9, 0xf5\n\n    const/16 v10, 0xf4\n\n    invoke-static {v10, v10, v9}, Landroid/graphics/Color;->rgb(III)I\n\n    move-result v11\n\n    const/16 v14, 0xc\n\n    invoke-static {v11, v14, v1}, La/e1;->C(IILandroid/content/Context;)Landroid/graphics/drawable/GradientDrawable;\n\n    move-result-object v11\n\n    invoke-virtual {v5, v11}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V\n\n    const/4 v11, 0x1\n\n    invoke-virtual {v5, v11}, Landroid/view/View;->setClipToOutline(Z)V\n\n    new-instance v11, Landroid/widget/LinearLayout$LayoutParams;\n\n    const/16 v15, 0x3a\n\n    invoke-static {v1}, Lcom/local/litereader/perf/CardSizing;->shelfW(Landroid/content/Context;)I\n\n    move-result v9\n\n    const/16 v10, 0x4e\n\n    invoke-static {v1}, Lcom/local/litereader/perf/CardSizing;->shelfH(Landroid/content/Context;)I\n\n    move-result v15\n\n    invoke-direct {v11, v9, v15}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V\n\n    invoke-static {v1, v14}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v9\n\n    iput v9, v11, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I\n\n    invoke-virtual {v8, v5, v11}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V\n\n    invoke-virtual {v7}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;\n\n    move-result-object v9\n\n    invoke-virtual {v5, v9}, Landroid/view/View;->setTag(Ljava/lang/Object;)V\n\n    sget-object v9, La/I;->c:Ljava/util/concurrent/ExecutorService;\n\n    new-instance v11, La/x;\n\n    const/4 v14, 0x4\n\n    invoke-direct {v11, v1, v7, v5, v14}, La/x;-><init>(Landroid/app/Activity;Ljava/lang/Object;Ljava/lang/Object;I)V\n\n    invoke-interface {v9, v11}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V\n\n    goto :goto_e\n\n    :cond_11\n    const/16 v10, 0x4e\n\n    :goto_e\n    invoke-static/range {p0 .. p0}, La/e1;->k(Landroid/content/Context;)Landroid/widget/LinearLayout;\n\n    move-result-object v5\n\n    sget v9, La/e1;->c:I\n\n    const/high16 v11, 0x41600000    # 14.0f\n\n    invoke-static {v1, v0, v11, v9}, La/e1;->H(Landroid/content/Context;Ljava/lang/String;FI)Landroid/widget/TextView;\n\n    move-result-object v0\n\n    sget-object v9, Landroid/graphics/Typeface;->DEFAULT:Landroid/graphics/Typeface;\n\n    const/4 v14, 0x1\n\n    invoke-virtual {v0, v9, v14}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;I)V\n\n    const/4 v9, 0x2\n\n    invoke-virtual {v0, v9}, Landroid/widget/TextView;->setMaxLines(I)V\n\n    sget-object v9, Landroid/text/TextUtils$TruncateAt;->END:Landroid/text/TextUtils$TruncateAt;\n\n    invoke-virtual {v0, v9}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V\n\n    invoke-virtual {v5, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V\n\n    new-instance v0, Ljava/lang/StringBuilder;\n\n    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V\n\n    invoke-virtual {v13}, Ljava/lang/String;->isEmpty()Z\n\n    move-result v14\n\n    if-eqz v14, :cond_12\n\n    move-object v13, v2\n\n    goto :goto_f\n\n    :cond_12\n    new-instance v14, Ljava/lang/StringBuilder;\n\n    invoke-direct {v14, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V\n\n    invoke-virtual {v14, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;\n\n    const-string v13, \" \\u00b7 \"\n\n    invoke-virtual {v14, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;\n\n    invoke-virtual {v14}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;\n\n    move-result-object v13\n\n    :goto_f\n    invoke-virtual {v0, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;\n\n    invoke-static {v7}, Lcom/local/litereader/android/MainActivity;->k(Ljava/io/File;)I\n\n    move-result v13\n\n    invoke-virtual {v0, v13}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;\n\n    const-string v13, \" \\u5f20\\u56fe\\u7247 \\u00b7 \"\n\n    invoke-virtual {v0, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;\n\n    invoke-static {v7}, La/p;->v(Ljava/io/File;)J\n\n    move-result-wide v13\n\n    invoke-static {v13, v14}, La/p;->n(J)Ljava/lang/String;\n\n    move-result-object v13\n\n    invoke-virtual {v0, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;\n\n    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;\n\n    move-result-object v0\n\n    sget v13, La/e1;->d:I\n\n    const/high16 v14, 0x41400000    # 12.0f\n\n    invoke-static {v1, v0, v14, v13}, La/e1;->H(Landroid/content/Context;Ljava/lang/String;FI)Landroid/widget/TextView;\n\n    move-result-object v0\n\n    const/4 v13, 0x6\n\n    invoke-static {v1, v13}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v15\n\n    const/4 v10, 0x0\n\n    invoke-virtual {v0, v10, v15, v10, v10}, Landroid/widget/TextView;->setPadding(IIII)V\n\n    const/4 v15, 0x1\n\n    invoke-virtual {v0, v15}, Landroid/widget/TextView;->setMaxLines(I)V\n\n    invoke-virtual {v0, v9}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V\n\n    invoke-virtual {v5, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V\n\n    new-instance v0, Landroid/widget/LinearLayout$LayoutParams;\n\n    const/high16 v9, 0x3f800000    # 1.0f\n\n    const/4 v15, -0x2\n\n    invoke-direct {v0, v10, v15, v9}, Landroid/widget/LinearLayout$LayoutParams;-><init>(IIF)V\n\n    invoke-virtual {v8, v5, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V\n\n    invoke-static/range {p0 .. p0}, La/e1;->k(Landroid/content/Context;)Landroid/widget/LinearLayout;\n\n    move-result-object v0\n\n    const/16 v5, 0x11\n\n    invoke-virtual {v0, v5}, Landroid/widget/LinearLayout;->setGravity(I)V\n\n    const-string v5, \"\\u9605\\u8bfb\"\n\n    invoke-virtual {v1, v5, v10}, Lcom/local/litereader/android/MainActivity;->n(Ljava/lang/String;Z)Landroid/widget/Button;\n\n    move-result-object v5\n\n    new-instance v15, La/q0;\n\n    invoke-direct {v15, v1, v7, v10}, La/q0;-><init>(Lcom/local/litereader/android/MainActivity;Ljava/io/File;I)V\n\n    invoke-virtual {v5, v15}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V\n\n    const-string v15, \"\\u4fdd\\u5b58\\u4f4d\\u7f6e\"\n\n    invoke-virtual {v1, v15, v10}, Lcom/local/litereader/android/MainActivity;->n(Ljava/lang/String;Z)Landroid/widget/Button;\n\n    move-result-object v15\n\n    new-instance v10, La/q0;\n\n    const/4 v9, 0x1\n\n    invoke-direct {v10, v1, v7, v9}, La/q0;-><init>(Lcom/local/litereader/android/MainActivity;Ljava/io/File;I)V\n\n    invoke-virtual {v15, v10}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V\n\n    const-string v10, \"\\u5220\\u9664\"\n\n    invoke-virtual {v1, v10, v9}, Lcom/local/litereader/android/MainActivity;->n(Ljava/lang/String;Z)Landroid/widget/Button;\n\n    move-result-object v10\n\n    new-instance v9, La/q0;\n\n    const/4 v11, 0x2\n\n    invoke-direct {v9, v1, v7, v11}, La/q0;-><init>(Lcom/local/litereader/android/MainActivity;Ljava/io/File;I)V\n\n    invoke-virtual {v10, v9}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V\n\n    invoke-virtual {v0, v5}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V\n\n    new-instance v5, Landroid/widget/LinearLayout$LayoutParams;\n\n    const/4 v9, -0x2\n\n    invoke-direct {v5, v9, v9}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V\n\n    const/4 v11, 0x3\n\n    invoke-static {v1, v11}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v13\n\n    iput v13, v5, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I\n\n    invoke-virtual {v0, v15, v5}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V\n\n    new-instance v5, Landroid/widget/LinearLayout$LayoutParams;\n\n    invoke-direct {v5, v9, v9}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V\n\n    invoke-static {v1, v11}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v13\n\n    iput v13, v5, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I\n\n    invoke-virtual {v0, v10, v5}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V\n\n    new-instance v5, Landroid/widget/LinearLayout$LayoutParams;\n\n    invoke-direct {v5, v9, v9}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V\n\n    const/16 v9, 0x8\n\n    invoke-static {v1, v9}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v10\n\n    iput v10, v5, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I\n\n    invoke-virtual {v8, v0, v5}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V\n\n    const/4 v5, 0x1\n\n    invoke-virtual {v8, v5}, Landroid/view/View;->setClickable(Z)V\n\n    new-instance v0, La/Y0;\n\n    invoke-direct {v0}, Ljava/lang/Object;-><init>()V\n\n    invoke-virtual {v8, v0}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V\n\n    new-instance v0, La/q0;\n\n    const/4 v9, 0x3\n\n    invoke-direct {v0, v1, v7, v9}, La/q0;-><init>(Lcom/local/litereader/android/MainActivity;Ljava/io/File;I)V\n\n    invoke-virtual {v8, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V\n\n    new-instance v0, Landroid/widget/LinearLayout$LayoutParams;\n\n    const/4 v7, -0x1\n\n    const/4 v10, -0x2\n\n    invoke-direct {v0, v7, v10}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V\n\n    const/16 v11, 0xc\n\n    invoke-static {v1, v11}, La/e1;->m(Landroid/content/Context;I)I\n\n    move-result v13\n\n    iput v13, v0, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I\n\n    invoke-static {v8}, Lcom/local/litereader/perf/CardSizing;->shelf(Landroid/widget/LinearLayout;)V\n\n    invoke-virtual {v3, v8, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V\n\n    return-void\n.end method\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/com/local/litereader/android/ReaderActivity.smali",
+      "before": "84e756794176ba6807706fe67c293cf3ed24caf1149ad6d9041fad1eb751156d",
+      "after": "621fc6890de52af388dc585185856e5e84fb38cfb5f9ca0c1f2dd7b61e517837",
+      "edits": [
+        [
+          37,
+          3,
+          "    invoke-static {}, Lcom/local/litereader/perf/ReaderDemand;->create()Ljava/util/concurrent/ExecutorService;\n"
+        ],
+        [
+          92,
+          0,
+          "\n    invoke-static/range {p0 .. p0}, Lcom/local/litereader/perf/PrivacyRecents;->attach(Landroid/app/Activity;)V\n\n    invoke-static {p0}, Lcom/local/litereader/perf/PerfTrace;->reader(Ljava/lang/Object;)V\n"
+        ],
+        [
+          355,
+          0,
+          ".method protected final onStart()V\n    .locals 0\n\n    invoke-super {p0}, Landroid/app/Activity;->onStart()V\n\n    invoke-static {p0}, Lcom/local/litereader/perf/ReaderGroups;->resume(Landroid/app/Activity;)V\n\n    return-void\n.end method\n\n.method protected final onStop()V\n    .locals 0\n\n    invoke-super {p0}, Landroid/app/Activity;->onStop()V\n\n    invoke-static {p0}, Lcom/local/litereader/perf/ReaderGroups;->pause(Landroid/app/Activity;)V\n\n    return-void\n.end method\n\n"
+        ],
+        [
+          357,
+          0,
+          "\n    invoke-static {p0}, Lcom/local/litereader/perf/ReaderGroups;->close(Landroid/app/Activity;)V\n"
+        ],
+        [
+          362,
+          0,
+          "    invoke-static {p0}, Lcom/local/litereader/perf/TemplateAhead;->close(Landroid/app/Activity;)V\n\n    invoke-static {p0}, Lcom/local/litereader/perf/EarlyChapter;->close(Landroid/app/Activity;)V\n\n    invoke-static {p0}, Lcom/local/litereader/perf/PerfTrace;->readerClosed(Ljava/lang/Object;)V\n\n"
+        ]
+      ]
+    },
+    {
+      "path": "smali/com/local/litereader/android/TestNotificationPermission.smali",
+      "before": null,
+      "after": "e892d61553a3de6270430ba6be44ecfd9748a7e3830bc5dc91cacc43be172f9f",
+      "edits": [
+        [
+          0,
+          0,
+          ".class public final Lcom/local/litereader/android/TestNotificationPermission;\n.super Ljava/lang/Object;\n\n# Called only from the user's download click, after the original foreground\n# service start succeeded. Denial never cancels or gates the download.\n.method public static request(Landroid/app/Activity;)V\n    .locals 3\n\n    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I\n    const/16 v1, 0x21\n    if-lt v0, v1, :done\n\n    const-string v0, \"android.permission.POST_NOTIFICATIONS\"\n    invoke-virtual {p0, v0}, Landroid/app/Activity;->checkSelfPermission(Ljava/lang/String;)I\n    move-result v1\n    if-eqz v1, :done\n\n    invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z\n    move-result v1\n    if-nez v1, :done\n    invoke-virtual {p0}, Landroid/app/Activity;->isDestroyed()Z\n    move-result v1\n    if-nez v1, :done\n\n    const/4 v1, 0x1\n    new-array v1, v1, [Ljava/lang/String;\n    const/4 v2, 0x0\n    aput-object v0, v1, v2\n    const/16 v2, 0x8a3\n\n    :try_start\n    invoke-virtual {p0, v1, v2}, Landroid/app/Activity;->requestPermissions([Ljava/lang/String;I)V\n    :try_end\n    .catch Ljava/lang/RuntimeException; {:try_start .. :try_end} :failed\n    goto :done\n\n    :failed\n    move-exception v0\n    const-string v1, \"JMreadTest\"\n    const-string v2, \"Notification permission prompt unavailable; download continues.\"\n    invoke-static {v1, v2, v0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I\n\n    :done\n    return-void\n.end method\n"
+        ]
+      ]
+    },
+    {
+      "path": "unknown/META-INF/com/android/build/gradle/app-metadata.properties",
+      "before": "4cb06b8e3d74ab903adb1280e77a69a759dff50105be008adb82b67b0d408c1d",
+      "after": null,
+      "edits": [
+        [
+          0,
+          2,
+          ""
+        ]
+      ]
+    }
+  ]
+}
